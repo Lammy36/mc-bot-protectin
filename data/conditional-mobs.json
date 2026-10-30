@@ -1,0 +1,10 @@
+{
+  "conditional": [
+    "enderman",
+    "piglin",
+    "zombified_piglin",
+    "bee",
+    "wolf",
+    "polar_bear"
+  ]
+}

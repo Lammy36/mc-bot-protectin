@@ -1,0 +1,41 @@
+{
+  "server": {
+    "host": "anhemdanlang.mcsh.gg",
+    "port": 25565,
+    "username": "meow",
+    "version": "1.21.11",
+    "auth": "offline"
+  },
+  "guardian": {
+    "enabled": true,
+    "protectAllPlayers": true,
+    "detectionRadius": 32,
+    "criticalDistance": 6,
+    "warningCooldown": 10000,
+    "reassessmentInterval": 1000,
+    "followDistance": 3,
+    "maxThreatsPerPlayer": 4,
+    "evacuationThreshold": 60
+  },
+  "navigation": {
+    "enabled": true,
+    "avoidLava": true,
+    "avoidDangerousDrops": true,
+    "allowBlockBreaking": false,
+    "allowBlockPlacement": false
+  },
+  "shelter": {
+    "enabled": false,
+    "materials": ["cobblestone", "oak_planks"],
+    "maxRadius": 3
+  },
+  "permissions": {
+    "administrators": []
+  },
+  "reconnect": {
+    "enabled": true,
+    "initialDelay": 5000,
+    "maximumDelay": 60000,
+    "maxAttempts": 5000
+  }
+}
