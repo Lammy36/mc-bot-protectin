@@ -1,0 +1,10 @@
+{
+  "phase": "basics",
+  "steps": [
+    {
+      "step": "spawn",
+      "at": "2026-12-18T18:47:53.041Z"
+    }
+  ],
+  "exitCode": 4
+}

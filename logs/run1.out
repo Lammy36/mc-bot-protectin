@@ -1,0 +1,87 @@
+2026-12-16T06:52:07.242Z STATE saved (phase start basics): {"pos":{"x":0.69,"y":29,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:52:07.243Z CONNECT KiloBot1 @ join.wrd.kr:25634 version=false auth=offline (survival-only, no server commands will be sent)
+2026-12-16T06:52:09.577Z CHAT [GSit] New version available: 3.9.0! Current version: 3.7.0! Download the latest version: https://www.spigotmc.org/resources/GSit.62325
+2026-12-16T06:52:09.580Z HEALTH health=20 food=20 pos={"x":0.69,"y":29,"z":1.36}
+2026-12-16T06:52:09.580Z CHAT Welcome, KiloBot1!
+2026-12-16T06:52:09.581Z CHAT Type /help for a list of commands.
+2026-12-16T06:52:09.581Z CHAT Type /list to see who else is online.
+2026-12-16T06:52:09.581Z CHAT Players online: 2 - World time: 5:50 AM
+2026-12-16T06:52:09.581Z CHAT You have no new mail.
+2026-12-16T06:52:09.582Z CHAT KiloBot1 joined the game
+2026-12-16T06:52:10.136Z CHAT [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3
+2026-12-16T06:52:10.385Z SPAWN pos={"x":0.69,"y":29,"z":1.36} health=20 food=20 dimension=the_nether gameMode=survival timeOfDay=0
+2026-12-16T06:52:10.385Z INVENTORY_BEFORE compass x1, golden_apple x1, honey_block x1
+2026-12-16T06:52:10.386Z ARMOR_BEFORE (no armor) held=honey_block
+2026-12-16T06:52:10.386Z ANNOUNCE sent (plain text)
+2026-12-16T06:52:10.387Z STATE saved (after spawn): {"pos":{"x":0.69,"y":29,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:52:10.388Z BASICS v15 start budgetMs=165000 deadline=2026-12-16T06:54:55.388Z pos={"x":0.69,"y":29,"z":1.36} tod=0 health=20 food=20 home={"x":-62,"z":290} travel={"stage":2,"idx":10,"legs":10,"originPos":{"x":-10,"y":62,"z":346},"furthest":{"x":-250,"y":62,"z":265},"x":-300,"z":230} dimension=the_nether
+2026-12-16T06:52:10.388Z DIMENSION_GUARD at basics start dimension=the_nether phase=basics, running escapeOtherDimension
+2026-12-16T06:52:10.390Z ESCAPE2 start dimension=the_nether pos={"x":0.69,"y":29,"z":1.36} health=20 food=20 deathsBefore=12 entryCol=0,1
+2026-12-16T06:52:10.390Z DIGSPIRAL start pos={"x":0.69,"y":29,"z":1.36} health=20 dimension=the_nether goldenAppleSuspended=true
+2026-12-16T06:52:10.391Z DIGSPIRAL spiral1 column selected col=0,1 below=raw_iron_block y=29.0
+2026-12-16T06:52:10.391Z DEPTH level=1 col=0,1 feetY=29 below=raw_iron_block canDig=true dist=1.27 y=29.0 health=20 food=20 invRawIron=0
+2026-12-16T06:52:10.391Z PROBE fy=29 own:raw_iron_block/27 | E:raw_iron_block/27+below:raw_iron_block/27=54 | W:raw_iron_block/27+below:raw_iron_block/27=54 | S:raw_iron_block/27+below:raw_iron_block/27=54 | N:raw_iron_block/27+below:raw_iron_block/27=54 choice=STAY cost=27 pos={"x":0.69,"y":29,"z":1.36} invRawIron=0
+2026-12-16T06:52:10.392Z DEPTH edge-probe stayCost=27 edgeDir=none<=32 col=0,1 fy=29
+2026-12-16T06:52:10.393Z TOOL none suitable for raw_iron_block
+2026-12-16T06:52:10.659Z CHAT <KiloBot1> KiloBot: attempting Ender Dragon kill on this server. Wish me luck!
+2026-12-16T06:52:11.555Z CHAT <KiloHelper> KiloBot1, still by the lake — tower-sheltering on a pillar until dawn.
+2026-12-16T06:52:11.607Z CHAT [Skills] New update available! You are on version 2.4.0, latest version is 2.4.1
+2026-12-16T06:52:11.607Z CHAT [Skills] Download it on Modrinth: https://modrinth.com/plugin/uDdZAVls/version/hALUURBn
+2026-12-16T06:52:13.205Z CHAT <KiloHelper> Good luck, KiloBot1!! KiloHelper is here to assist — I will gear up, gather, fight and bring supplies for your dragon run. Tell me any task anytime! My pos 27, 63, 341.
+2026-12-16T06:52:14.855Z CHAT <KiloHelper> Hey KiloBot1! KiloHelper here, ready to assist you. I have dirtx28 brown_mushroomx3 brown_mushroomx3 brown_mushroomx2. Say follow/gather/craft/fight anytime.
+2026-12-16T06:52:35.646Z DEPTH level=1 dig raw_iron_block ok=true ms=25253 est=27 yBefore=29.0 yAfterDig=28.0 health=20
+2026-12-16T06:52:36.446Z DEPTH level=1 done y=28.0 health=20 dimension=the_nether deaths=12
+2026-12-16T06:52:36.447Z STATE saved (shaft level 1): {"pos":{"x":0.69,"y":28,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:52:36.447Z DEPTH level=2 col=0,1 feetY=28 below=raw_iron_block canDig=true dist=1.27 y=28.0 health=20 food=20 invRawIron=0
+2026-12-16T06:52:36.447Z PROBE fy=28 own:raw_iron_block/27 | E:raw_iron_block/27+below:raw_iron_block/27=54 | W:raw_iron_block/27+below:raw_iron_block/27=54 | S:raw_iron_block/27+below:raw_iron_block/27=54 | N:raw_iron_block/27+below:raw_iron_block/27=54 choice=STAY cost=27 pos={"x":0.69,"y":28,"z":1.36} invRawIron=0
+2026-12-16T06:52:36.447Z DEPTH edge-probe stayCost=27 edgeDir=none<=32 col=0,1 fy=28
+2026-12-16T06:52:36.448Z TOOL none suitable for raw_iron_block
+2026-12-16T06:52:36.753Z CHAT <KiloHelper> KiloBot1, checking in — where are you? Share coords and I will come help.
+2026-12-16T06:53:01.698Z DEPTH level=2 dig raw_iron_block ok=true ms=25250 est=27 yBefore=28.0 yAfterDig=27.0 health=20
+2026-12-16T06:53:02.499Z DEPTH level=2 done y=27.0 health=20 dimension=the_nether deaths=12
+2026-12-16T06:53:02.499Z STATE saved (shaft level 2): {"pos":{"x":0.69,"y":27,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:53:02.499Z DEPTH level=3 col=0,1 feetY=27 below=raw_iron_block canDig=true dist=1.27 y=27.0 health=20 food=20 invRawIron=0
+2026-12-16T06:53:02.499Z PROBE fy=27 own:raw_iron_block/27 | E:raw_iron_block/27+below:raw_iron_block/27=54 | W:raw_iron_block/27+below:raw_iron_block/27=54 | S:raw_iron_block/27+below:raw_iron_block/27=54 | N:raw_iron_block/27+below:raw_iron_block/27=54 choice=STAY cost=27 pos={"x":0.69,"y":27,"z":1.36} invRawIron=0
+2026-12-16T06:53:02.500Z DEPTH edge-probe stayCost=27 edgeDir=none<=32 col=0,1 fy=27
+2026-12-16T06:53:02.500Z TOOL none suitable for raw_iron_block
+2026-12-16T06:53:19.956Z CHAT <KiloHelper> KiloBot1, assisting you is my job — give me a task: follow, fight, hunt food, mine, or craft.
+2026-12-16T06:53:27.753Z DEPTH level=3 dig raw_iron_block ok=true ms=25253 est=27 yBefore=27.0 yAfterDig=26.0 health=20
+2026-12-16T06:53:28.554Z DEPTH level=3 done y=26.0 health=20 dimension=the_nether deaths=12
+2026-12-16T06:53:28.554Z STATE saved (shaft level 3): {"pos":{"x":0.69,"y":26,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:53:28.554Z DEPTH level=4 col=0,1 feetY=26 below=raw_iron_block canDig=true dist=1.27 y=26.0 health=20 food=20 invRawIron=0
+2026-12-16T06:53:28.554Z PROBE fy=26 own:raw_iron_block/27 | E:raw_iron_block/27+below:raw_iron_block/27=54 | W:raw_iron_block/27+below:raw_iron_block/27=54 | S:raw_iron_block/27+below:raw_iron_block/27=54 | N:raw_iron_block/27+below:raw_iron_block/27=54 choice=STAY cost=27 pos={"x":0.69,"y":26,"z":1.36} invRawIron=0
+2026-12-16T06:53:28.555Z DEPTH edge-probe stayCost=27 edgeDir=none<=32 col=0,1 fy=26
+2026-12-16T06:53:28.555Z TOOL none suitable for raw_iron_block
+2026-12-16T06:53:53.805Z DEPTH level=4 dig raw_iron_block ok=true ms=25250 est=27 yBefore=26.0 yAfterDig=25.0 health=20
+2026-12-16T06:53:54.606Z DEPTH level=4 done y=25.0 health=20 dimension=the_nether deaths=12
+2026-12-16T06:53:54.606Z STATE saved (shaft level 4): {"pos":{"x":0.69,"y":25,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:53:54.606Z DEPTH level=5 col=0,1 feetY=25 below=raw_iron_block canDig=true dist=1.27 y=25.0 health=20 food=20 invRawIron=0
+2026-12-16T06:53:54.606Z PROBE fy=25 own:raw_iron_block/27 | E:raw_iron_block/27+below:raw_iron_block/27=54 | W:raw_iron_block/27+below:raw_iron_block/27=54 | S:raw_iron_block/27+below:raw_iron_block/27=54 | N:raw_iron_block/27+below:raw_iron_block/27=54 choice=STAY cost=27 pos={"x":0.69,"y":25,"z":1.36} invRawIron=0
+2026-12-16T06:53:54.607Z DEPTH edge-probe stayCost=27 edgeDir=none<=32 col=0,1 fy=25
+2026-12-16T06:53:54.607Z TOOL none suitable for raw_iron_block
+2026-12-16T06:54:19.858Z DEPTH level=5 dig raw_iron_block ok=true ms=25251 est=27 yBefore=25.0 yAfterDig=24.0 health=20
+2026-12-16T06:54:20.658Z DEPTH level=5 done y=24.0 health=20 dimension=the_nether deaths=12
+2026-12-16T06:54:20.658Z STATE saved (shaft level 5): {"pos":{"x":0.69,"y":24,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:54:20.658Z DEPTH level=6 col=0,1 feetY=24 below=raw_iron_block canDig=true dist=1.27 y=24.0 health=20 food=20 invRawIron=0
+2026-12-16T06:54:20.658Z PROBE fy=24 own:raw_iron_block/27 | E:raw_iron_block/27+below:raw_iron_block/27=54 | W:raw_iron_block/27+below:raw_iron_block/27=54 | S:raw_iron_block/27+below:raw_iron_block/27=54 | N:raw_iron_block/27+below:raw_iron_block/27=54 choice=STAY cost=27 pos={"x":0.69,"y":24,"z":1.36} invRawIron=0
+2026-12-16T06:54:20.659Z DEPTH edge-probe stayCost=27 edgeDir=none<=32 col=0,1 fy=24
+2026-12-16T06:54:20.659Z TOOL none suitable for raw_iron_block
+2026-12-16T06:54:45.389Z DIG failed raw_iron_block @0,23,1: dig raw_iron_block timeout after 24729ms
+2026-12-16T06:54:45.389Z DEPTH level=6 dig raw_iron_block ok=false ms=24730 est=27 yBefore=24.0 yAfterDig=24.0 health=20
+2026-12-16T06:54:45.389Z DEPTH dig fail streak=1 key=0,23,1,raw_iron_block
+2026-12-16T06:54:46.190Z DEPTH level=6 done y=24.0 health=20 dimension=the_nether deaths=12
+2026-12-16T06:54:46.190Z STATE saved (shaft level 6): {"pos":{"x":0.69,"y":24,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:54:49.954Z CHAT <KiloHelper> KiloBot1, team update — inventory: dirtx24 brown_mushroomx3 brown_mushroomx3 brown_mushroomx2. Dragon plan: gear up, eyes, stronghold, End beds.
+2026-12-16T06:54:51.190Z ESCAPE2 dig-spiral did not escape (dimension=the_nether pos={"x":0.69,"y":24,"z":1.36}), continuing fallbacks with remaining budget
+2026-12-16T06:54:51.228Z ESCAPE2 v3 portal entry check portal=nether_portal @3,65,0 dist=2.7 pos={"x":0.69,"y":24,"z":1.36} onGround=true
+2026-12-16T06:54:51.229Z ESCAPE2 v3 platformTopY(median excl portal col±1)=30 samples=160 portalCol=3,0
+2026-12-16T06:54:51.260Z ESCAPE2 digout platformTopY(median excl portal col)=30 samples=160 entryPos={"x":0.69,"y":24,"z":1.36} onGround=true
+2026-12-16T06:54:52.812Z ESCAPE2 portal-top-walk portal=nether_portal @3,65,0 pos={"x":0.69,"y":24,"z":1.36}
+2026-12-16T06:54:52.834Z ESCAPE2 portal-seek found=4 nearest=nether_portal @3,65,0
+2026-12-16T06:54:52.835Z ESCAPE2_FAIL dimension=the_nether pos={"x":0.69,"y":24,"z":1.36} deaths 12->12 steps=[digSpiral1 levels=5 y=24.0 health=20; portalSeek=4] (guard persists next run)
+2026-12-16T06:54:52.835Z STATE saved (escape2 fail): {"pos":{"x":0.69,"y":24,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:54:52.835Z DIMENSION_GUARD escapeEnd failed/still wrong dimension=the_nether, aborting basics this run (guard persists next run)
+2026-12-16T06:54:52.835Z STATE saved (dimension guard abort): {"pos":{"x":0.69,"y":24,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:54:52.835Z STATE saved (before quit phase=basics code=4): {"pos":{"x":0.69,"y":24,"z":1.36},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T06:54:52.836Z EXIT code=4 phase=basics
+2026-12-16T06:54:53.082Z BOT END reason=basics done

@@ -1,0 +1,139 @@
+2026-12-16T07:10:17.679Z STATE saved (phase start basics): {"pos":{"x":0.41,"y":1,"z":1.3},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:10:17.679Z CONNECT KiloBot1 @ join.wrd.kr:25634 version=false auth=offline (survival-only, no server commands will be sent)
+2026-12-16T07:10:20.060Z CHAT [GSit] New version available: 3.9.0! Current version: 3.7.0! Download the latest version: https://www.spigotmc.org/resources/GSit.62325
+2026-12-16T07:10:20.063Z HEALTH health=20 food=20 pos={"x":0.41,"y":1,"z":1.3}
+2026-12-16T07:10:20.063Z CHAT Welcome, KiloBot1!
+2026-12-16T07:10:20.064Z CHAT Type /help for a list of commands.
+2026-12-16T07:10:20.064Z CHAT Type /list to see who else is online.
+2026-12-16T07:10:20.064Z CHAT Players online: 2 - World time: 4:18 AM
+2026-12-16T07:10:20.064Z CHAT You have no new mail.
+2026-12-16T07:10:20.065Z CHAT KiloBot1 joined the game
+2026-12-16T07:10:20.602Z CHAT [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3
+2026-12-16T07:10:20.868Z SPAWN pos={"x":0.41,"y":1,"z":1.3} health=20 food=20 dimension=the_nether gameMode=survival timeOfDay=0
+2026-12-16T07:10:20.869Z INVENTORY_BEFORE compass x1, golden_apple x1, honey_block x1
+2026-12-16T07:10:20.869Z ARMOR_BEFORE (no armor) held=honey_block
+2026-12-16T07:10:20.869Z ANNOUNCE sent (plain text)
+2026-12-16T07:10:20.870Z STATE saved (after spawn): {"pos":{"x":0.41,"y":1,"z":1.3},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:10:20.871Z BASICS v15 start budgetMs=165000 deadline=2026-12-16T07:13:05.871Z pos={"x":0.41,"y":1,"z":1.3} tod=0 health=20 food=20 home={"x":-62,"z":290} travel={"stage":2,"idx":10,"legs":10,"originPos":{"x":-10,"y":62,"z":346},"furthest":{"x":-250,"y":62,"z":265},"x":-300,"z":230} dimension=the_nether
+2026-12-16T07:10:20.871Z DIMENSION_GUARD at basics start dimension=the_nether phase=basics, running escapeOtherDimension
+2026-12-16T07:10:20.873Z ESCAPE2 start dimension=the_nether pos={"x":0.41,"y":1,"z":1.3} health=20 food=20 deathsBefore=12 entryCol=0,1
+2026-12-16T07:10:20.873Z DIGSPIRAL start pos={"x":0.41,"y":1,"z":1.3} health=20 dimension=the_nether goldenAppleSuspended=true
+2026-12-16T07:10:20.874Z DIGSPIRAL column below-bedrock all neighbour probes inf, not shifting (landing phase next)
+2026-12-16T07:10:20.874Z DIGSPIRAL spiral1 column selected col=0,1 below=bedrock y=1.0
+2026-12-16T07:10:20.874Z DEPTH level=1 col=0,1 feetY=1 below=bedrock canDig=false dist=1.12 y=1.0 health=20 food=20 invRawIron=0
+2026-12-16T07:10:20.874Z PROBE fy=1 own:bedrock/inf | E:raw_iron_block/27+below:bedrock/inf=inf | W:raw_iron_block/27+below:bedrock/inf=inf | S:raw_iron_block/27+below:bedrock/inf=inf | N:raw_iron_block/27+below:bedrock/inf=inf choice=STAY cost=inf pos={"x":0.41,"y":1,"z":1.3} invRawIron=0
+2026-12-16T07:10:20.875Z THIN_FLOOR fy-2=air fy-3=air belowOwn=bedrock col=0,1 fy=1 (dig belowOwn as usual; multi-block fall expected)
+2026-12-16T07:10:20.876Z DEPTH edge-probe stayCost=Infinity edgeDir=none<=32 col=0,1 fy=1
+2026-12-16T07:10:20.876Z DEPTH level=1 below bedrock and all neighbour probes inf, breaking spiral to landing-alive phase
+2026-12-16T07:10:21.139Z CHAT <KiloBot1> KiloBot: attempting Ender Dragon kill on this server. Wish me luck!
+2026-12-16T07:10:21.435Z CHAT <KiloHelper> Good luck, KiloBot1!! KiloHelper is here to assist — I will gear up, gather, fight and bring supplies for your dragon run. Tell me any task anytime! My pos 54, 71, 342.
+2026-12-16T07:10:22.135Z CHAT [Skills] New update available! You are on version 2.4.0, latest version is 2.4.1
+2026-12-16T07:10:22.136Z CHAT [Skills] Download it on Modrinth: https://modrinth.com/plugin/uDdZAVls/version/hALUURBn
+2026-12-16T07:10:23.085Z CHAT <KiloHelper> Hey KiloBot1! KiloHelper here, ready to assist you. I have dirtx35 brown_mushroomx4 brown_mushroomx5 brown_mushroomx3. Say follow/gather/craft/fight anytime.
+2026-12-16T07:10:25.878Z DIGSPIRAL landing-alive continuation pos={"x":0.41,"y":1,"z":1.3} y=1.0 health=20
+2026-12-16T07:10:25.900Z DIGSPIRAL lava-seek R48 found=0
+2026-12-16T07:10:25.900Z DIGSPIRAL second spiral at landing spot pos={"x":0.41,"y":1,"z":1.3}
+2026-12-16T07:10:25.900Z DIGSPIRAL column below-bedrock all neighbour probes inf, not shifting (landing phase next)
+2026-12-16T07:10:25.901Z DIGSPIRAL spiral2-landing column selected col=0,1 below=bedrock y=1.0
+2026-12-16T07:10:25.901Z DEPTH level=1 col=0,1 feetY=1 below=bedrock canDig=false dist=1.12 y=1.0 health=20 food=20 invRawIron=0
+2026-12-16T07:10:25.901Z PROBE fy=1 own:bedrock/inf | E:raw_iron_block/27+below:bedrock/inf=inf | W:raw_iron_block/27+below:bedrock/inf=inf | S:raw_iron_block/27+below:bedrock/inf=inf | N:raw_iron_block/27+below:bedrock/inf=inf choice=STAY cost=inf pos={"x":0.41,"y":1,"z":1.3} invRawIron=0
+2026-12-16T07:10:25.901Z THIN_FLOOR fy-2=air fy-3=air belowOwn=bedrock col=0,1 fy=1 (dig belowOwn as usual; multi-block fall expected)
+2026-12-16T07:10:25.901Z DEPTH edge-probe stayCost=Infinity edgeDir=none<=32 col=0,1 fy=1
+2026-12-16T07:10:25.901Z DEPTH level=1 below bedrock and all neighbour probes inf, breaking spiral to landing-alive phase
+2026-12-16T07:10:33.903Z ESCAPE2 dig-spiral did not escape (dimension=the_nether pos={"x":0.41,"y":1,"z":1.3}), continuing fallbacks with remaining budget
+2026-12-16T07:10:33.919Z ESCAPE2 v3 portal entry check portal=none dist=999.0 pos={"x":0.41,"y":1,"z":1.3} onGround=true
+2026-12-16T07:10:33.933Z ESCAPE2 digout platformTopY(median excl portal col)=7 samples=169 entryPos={"x":0.41,"y":1,"z":1.3} onGround=true
+2026-12-16T07:10:33.954Z TOOL none suitable for raw_iron_block
+2026-12-16T07:10:52.034Z CHAT <KiloHelper> KiloBot1, checking in — where are you? Share coords and I will come help.
+2026-12-16T07:10:58.956Z DIG failed raw_iron_block @0,2,0: dig raw_iron_block timeout after 25000ms
+2026-12-16T07:10:58.957Z DIGOUT head dig raw_iron_block @0,2,0 ok=false ms=25003 pos={"x":0.41,"y":1,"z":1.3}
+2026-12-16T07:10:58.957Z TOOL none suitable for raw_iron_block
+2026-12-16T07:11:19.035Z CHAT <KiloHelper> KiloBot1, KiloHelper status: (54,71,342) HP16.166667938232422 food13 working on gathering wood.
+2026-12-16T07:11:23.958Z DIG failed raw_iron_block @0,1,0: dig raw_iron_block timeout after 25000ms
+2026-12-16T07:11:23.958Z DIGOUT feet dig raw_iron_block @0,1,0 ok=false ms=25001 pos={"x":0.41,"y":1,"z":1.3}
+2026-12-16T07:11:25.059Z DIGOUT iter=0 dugAny=true pos={"x":0.41,"y":1,"z":1.3} bearing=0,-1 feet=air below=bedrock onGround=true onTop=false
+2026-12-16T07:11:25.084Z TOOL none suitable for raw_iron_block
+2026-12-16T07:11:28.944Z DIG failed raw_iron_block @0,2,0: dig raw_iron_block timeout after 3859ms
+2026-12-16T07:11:28.944Z DIGOUT head dig raw_iron_block @0,2,0 ok=false ms=3860 pos={"x":0.41,"y":1,"z":1.3}
+2026-12-16T07:11:30.045Z DIGOUT iter=1 dugAny=true pos={"x":0.41,"y":1,"z":1.3} bearing=0,-1 feet=air below=bedrock onGround=true onTop=false
+2026-12-16T07:11:31.558Z ESCAPE2 portal-top-walk portal=none pos={"x":0.41,"y":1,"z":1.3}
+2026-12-16T07:11:31.568Z ESCAPE2 walkoff-past-portal dir=0,-1 portal=none pos={"x":0.41,"y":1,"z":1.3}
+2026-12-16T07:11:46.586Z ESCAPE2 walkoff-past-portal done pos={"x":0.41,"y":1,"z":1.3} dimension=the_nether deaths=12
+2026-12-16T07:11:54.588Z ESCAPE2 staircase dig-down v2 start pos={"x":0.41,"y":1,"z":1.3}
+2026-12-16T07:11:54.588Z DIG cannot reach bedrock @1,0,1 dist=1.20
+2026-12-16T07:11:54.588Z ESCAPE2 stair dig col=1,1 lvlOff=-1 bedrock ok=false ms=0
+2026-12-16T07:11:55.789Z ESCAPE2 stair iter=0 intoCol=1,1 dugOk=false y 1.0->1.5 pos={"x":0.68,"y":1.53,"z":1.35}
+2026-12-16T07:11:55.789Z DIG cannot reach bedrock @0,0,2 dist=1.79
+2026-12-16T07:11:55.789Z ESCAPE2 stair dig col=0,2 lvlOff=-1 bedrock ok=false ms=0
+2026-12-16T07:11:56.990Z ESCAPE2 stair iter=1 intoCol=0,2 dugOk=false y 1.5->1.0 pos={"x":0.65,"y":1,"z":1.65}
+2026-12-16T07:11:56.990Z DIG cannot reach bedrock @-1,0,1 dist=2.03
+2026-12-16T07:11:56.990Z ESCAPE2 stair dig col=-1,1 lvlOff=-1 bedrock ok=false ms=0
+2026-12-16T07:11:58.191Z ESCAPE2 stair iter=2 intoCol=-1,1 dugOk=false y 1.0->1.0 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:11:58.191Z ESCAPE2 stair abort: no descent >=1 in 3 iters (yCheckStart=1.0 yNow=1.0)
+2026-12-16T07:12:06.215Z ESCAPE2 portal-seek found=0
+2026-12-16T07:12:06.216Z ESCAPE2 walkoff probes 1,0:none -1,0:none 0,1:none 0,-1:none 1,1:none 1,-1:none -1,1:none -1,-1:none
+2026-12-16T07:12:06.216Z ESCAPE2 walkoff dir=1,0 edgeDist=null pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:06.216Z MANUAL_WALK start -> 6,1 range=1.2 budgetMs=6000 from {"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:06.217Z TOOL none suitable for raw_iron_block
+2026-12-16T07:12:12.217Z DIG failed raw_iron_block @1,1,1: dig raw_iron_block timeout after 5999ms
+2026-12-16T07:12:12.217Z MANUAL_WALK mined ahead raw_iron_block @1,1,1 ok=false
+2026-12-16T07:12:12.217Z MANUAL_WALK end stuck horiz=6.00 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:12.217Z ESCAPE2 walkoff dir=1,0 walked=6 pos={"x":0.37,"y":1,"z":1.61} belowAhead=bedrock
+2026-12-16T07:12:12.217Z MANUAL_WALK start -> 6,1 range=1.2 budgetMs=5999 from {"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:12.217Z TOOL none suitable for raw_iron_block
+2026-12-16T07:12:18.216Z DIG failed raw_iron_block @1,1,1: dig raw_iron_block timeout after 5999ms
+2026-12-16T07:12:18.217Z MANUAL_WALK mined ahead raw_iron_block @1,1,1 ok=false
+2026-12-16T07:12:18.217Z MANUAL_WALK end stuck horiz=6.00 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:18.217Z ESCAPE2 walkoff dir=1,0 walked=12 pos={"x":0.37,"y":1,"z":1.61} belowAhead=bedrock
+2026-12-16T07:12:21.218Z ESCAPE2 centre dig-down entryCol=0,1 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:21.218Z MANUAL_WALK start -> 0,1 range=0.6 budgetMs=6000 from {"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:21.218Z MANUAL_WALK ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:21.218Z MANUAL_WALK end ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:21.218Z ESCAPE2 dig depth=1 col=0,1 below=bedrock pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:21.219Z DIG cannot reach bedrock @0,0,1 dist=1.23
+2026-12-16T07:12:21.219Z ESCAPE2 dig depth=1 ok=false y=1.0 (droppedFromStart=0.0)
+2026-12-16T07:12:21.818Z MANUAL_WALK start -> 0,1 range=0.6 budgetMs=6000 from {"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:21.818Z MANUAL_WALK ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:21.818Z MANUAL_WALK end ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:21.818Z ESCAPE2 dig depth=2 col=0,1 below=bedrock pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:21.818Z DIG cannot reach bedrock @0,0,1 dist=1.23
+2026-12-16T07:12:21.818Z ESCAPE2 dig depth=2 ok=false y=1.0 (droppedFromStart=0.0)
+2026-12-16T07:12:22.418Z MANUAL_WALK start -> 0,1 range=0.6 budgetMs=6000 from {"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:22.419Z MANUAL_WALK ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:22.419Z MANUAL_WALK end ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:22.419Z ESCAPE2 dig depth=3 col=0,1 below=bedrock pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:22.419Z DIG cannot reach bedrock @0,0,1 dist=1.23
+2026-12-16T07:12:22.419Z ESCAPE2 dig depth=3 ok=false y=1.0 (droppedFromStart=0.0)
+2026-12-16T07:12:23.020Z MANUAL_WALK start -> 0,1 range=0.6 budgetMs=6000 from {"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:23.020Z MANUAL_WALK ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:23.020Z MANUAL_WALK end ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:23.020Z ESCAPE2 dig depth=4 col=0,1 below=bedrock pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:23.020Z DIG cannot reach bedrock @0,0,1 dist=1.23
+2026-12-16T07:12:23.020Z ESCAPE2 dig depth=4 ok=false y=1.0 (droppedFromStart=0.0)
+2026-12-16T07:12:23.620Z MANUAL_WALK start -> 0,1 range=0.6 budgetMs=6000 from {"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:23.620Z MANUAL_WALK ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:23.620Z MANUAL_WALK end ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:23.620Z ESCAPE2 dig depth=5 col=0,1 below=bedrock pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:23.620Z DIG cannot reach bedrock @0,0,1 dist=1.23
+2026-12-16T07:12:23.620Z ESCAPE2 dig depth=5 ok=false y=1.0 (droppedFromStart=0.0)
+2026-12-16T07:12:24.221Z MANUAL_WALK start -> 0,1 range=0.6 budgetMs=6000 from {"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:24.221Z MANUAL_WALK ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:24.221Z MANUAL_WALK end ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:24.221Z ESCAPE2 dig depth=6 col=0,1 below=bedrock pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:24.221Z DIG cannot reach bedrock @0,0,1 dist=1.23
+2026-12-16T07:12:24.221Z ESCAPE2 dig depth=6 ok=false y=1.0 (droppedFromStart=0.0)
+2026-12-16T07:12:24.821Z MANUAL_WALK start -> 0,1 range=0.6 budgetMs=6000 from {"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:24.821Z MANUAL_WALK ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:24.821Z MANUAL_WALK end ok horiz=0.17 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:24.821Z ESCAPE2 dig depth=7 col=0,1 below=bedrock pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:12:24.822Z DIG cannot reach bedrock @0,0,1 dist=1.23
+2026-12-16T07:12:24.822Z ESCAPE2 dig depth=7 ok=false y=1.0 (droppedFromStart=0.0)
+2026-12-16T07:12:25.638Z CHAT <KiloHelper> Paused, KiloBot1.
+2026-12-16T07:12:33.425Z ESCAPE2 lava-seek found40=0
+2026-12-16T07:12:33.426Z ESCAPE2_FAIL dimension=the_nether pos={"x":0.37,"y":1,"z":1.61} deaths 12->12 steps=[digSpiral1 levels=0 y=1.0 health=20; staircaseDone y=1.0; portalSeek=0; walkoffProbes=1,0:none/-1,0:none/0,1:none/0,-1:none/1,1:none/1,-1:none/-1,1:none/-1,-1:none; centreDigDone y=1.0; lavaSeek=0] (guard persists next run)
+2026-12-16T07:12:33.426Z STATE saved (escape2 fail): {"pos":{"x":0.37,"y":1,"z":1.61},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:12:33.426Z DIMENSION_GUARD escapeEnd failed/still wrong dimension=the_nether, aborting basics this run (guard persists next run)
+2026-12-16T07:12:33.427Z STATE saved (dimension guard abort): {"pos":{"x":0.37,"y":1,"z":1.61},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:12:33.427Z STATE saved (before quit phase=basics code=4): {"pos":{"x":0.37,"y":1,"z":1.61},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:12:33.427Z EXIT code=4 phase=basics
+2026-12-16T07:12:33.671Z BOT END reason=basics done

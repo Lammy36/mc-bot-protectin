@@ -1,0 +1,180 @@
+2026-12-16T07:25:33.561Z STATE saved (phase start basics): {"pos":{"x":1.7,"y":1,"z":1.51},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:25:33.561Z CONNECT KiloBot1 @ join.wrd.kr:25634 version=false auth=offline (survival-only, no server commands will be sent)
+2026-12-16T07:25:35.938Z CHAT [GSit] New version available: 3.9.0! Current version: 3.7.0! Download the latest version: https://www.spigotmc.org/resources/GSit.62325
+2026-12-16T07:25:35.943Z HEALTH health=20 food=20 pos={"x":1.7,"y":1,"z":1.51}
+2026-12-16T07:25:35.944Z CHAT Welcome, KiloBot1!
+2026-12-16T07:25:35.944Z CHAT Type /help for a list of commands.
+2026-12-16T07:25:35.944Z CHAT Type /list to see who else is online.
+2026-12-16T07:25:35.944Z CHAT Players online: 2 - World time: 7:40 AM
+2026-12-16T07:25:35.944Z CHAT You have no new mail.
+2026-12-16T07:25:35.945Z CHAT KiloBot1 joined the game
+2026-12-16T07:25:36.472Z CHAT [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3
+2026-12-16T07:25:36.747Z SPAWN pos={"x":1.7,"y":1,"z":1.51} health=20 food=20 dimension=the_nether gameMode=survival timeOfDay=0
+2026-12-16T07:25:36.747Z INVENTORY_BEFORE compass x1, golden_apple x1, honey_block x1
+2026-12-16T07:25:36.747Z ARMOR_BEFORE (no armor) held=honey_block
+2026-12-16T07:25:36.748Z ANNOUNCE sent (plain text)
+2026-12-16T07:25:36.749Z STATE saved (after spawn): {"pos":{"x":1.7,"y":1,"z":1.51},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:25:36.750Z BASICS v15 start budgetMs=165000 deadline=2026-12-16T07:28:21.750Z pos={"x":1.7,"y":1,"z":1.51} tod=0 health=20 food=20 home={"x":-62,"z":290} travel={"stage":2,"idx":10,"legs":10,"originPos":{"x":-10,"y":62,"z":346},"furthest":{"x":-250,"y":62,"z":265},"x":-300,"z":230} dimension=the_nether
+2026-12-16T07:25:36.750Z DIMENSION_GUARD at basics start dimension=the_nether phase=basics, running escapeOtherDimension
+2026-12-16T07:25:36.752Z ESCAPE2 start dimension=the_nether pos={"x":1.7,"y":1,"z":1.51} health=20 food=20 deathsBefore=12 entryCol=1,1
+2026-12-16T07:25:36.752Z EDGE_TABLE start origin=0,1 levels=1,2,31,50,68 mats=raw_iron_block|deepslate_tiles|deepslate_bricks|light_gray_concrete|honey_block|stone|obsidian capMs=25000
+2026-12-16T07:25:36.752Z EDGE y=1 dir=E dist=1 name=air
+2026-12-16T07:25:36.753Z EDGE y=1 dir=N dist=none<=96 name=-
+2026-12-16T07:25:36.753Z EDGE y=1 dir=W dist=none<=96 name=-
+2026-12-16T07:25:36.754Z EDGE y=1 dir=S dist=none<=96 name=-
+2026-12-16T07:25:36.755Z EDGE y=1 dir=NE dist=none<=96 name=-
+2026-12-16T07:25:36.755Z EDGE y=1 dir=SE dist=80 name=moss_block
+2026-12-16T07:25:36.756Z EDGE y=1 dir=SW dist=none<=96 name=-
+2026-12-16T07:25:36.758Z EDGE y=1 dir=NW dist=none<=96 name=-
+2026-12-16T07:25:36.759Z EDGE_TABLE y=1 min=1 dir=E name=air
+2026-12-16T07:25:36.759Z EDGE y=2 dir=E dist=1 name=air
+2026-12-16T07:25:36.759Z EDGE y=2 dir=N dist=1 name=air
+2026-12-16T07:25:36.759Z EDGE y=2 dir=W dist=1 name=air
+2026-12-16T07:25:36.759Z EDGE y=2 dir=S dist=none<=96 name=-
+2026-12-16T07:25:36.759Z EDGE y=2 dir=NE dist=none<=96 name=-
+2026-12-16T07:25:36.759Z EDGE y=2 dir=SE dist=80 name=moss_block
+2026-12-16T07:25:36.760Z EDGE y=2 dir=SW dist=none<=96 name=-
+2026-12-16T07:25:36.760Z EDGE y=2 dir=NW dist=none<=96 name=-
+2026-12-16T07:25:36.760Z EDGE_TABLE y=2 min=1 dir=E name=air
+2026-12-16T07:25:36.760Z EDGE y=31 dir=E dist=none<=96 name=-
+2026-12-16T07:25:36.760Z EDGE y=31 dir=N dist=none<=96 name=-
+2026-12-16T07:25:36.761Z EDGE y=31 dir=W dist=none<=96 name=-
+2026-12-16T07:25:36.761Z EDGE y=31 dir=S dist=none<=96 name=-
+2026-12-16T07:25:36.761Z EDGE y=31 dir=NE dist=none<=96 name=-
+2026-12-16T07:25:36.761Z EDGE y=31 dir=SE dist=none<=96 name=-
+2026-12-16T07:25:36.761Z EDGE y=31 dir=SW dist=35 name=redstone_ore
+2026-12-16T07:25:36.761Z EDGE y=31 dir=NW dist=none<=96 name=-
+2026-12-16T07:25:36.762Z EDGE_TABLE y=31 min=35 dir=SW name=redstone_ore
+2026-12-16T07:25:36.762Z EDGE y=50 dir=E dist=none<=96 name=-
+2026-12-16T07:25:36.762Z EDGE y=50 dir=N dist=none<=96 name=-
+2026-12-16T07:25:36.762Z EDGE y=50 dir=W dist=none<=96 name=-
+2026-12-16T07:25:36.763Z EDGE y=50 dir=S dist=none<=96 name=-
+2026-12-16T07:25:36.763Z EDGE y=50 dir=NE dist=none<=96 name=-
+2026-12-16T07:25:36.763Z EDGE y=50 dir=SE dist=none<=96 name=-
+2026-12-16T07:25:36.763Z EDGE y=50 dir=SW dist=none<=96 name=-
+2026-12-16T07:25:36.764Z EDGE y=50 dir=NW dist=none<=96 name=-
+2026-12-16T07:25:36.764Z EDGE_TABLE y=50 min=none<=96/unknown
+2026-12-16T07:25:36.764Z EDGE y=68 dir=E dist=1 name=air
+2026-12-16T07:25:36.764Z EDGE y=68 dir=N dist=1 name=air
+2026-12-16T07:25:36.764Z EDGE y=68 dir=W dist=1 name=air
+2026-12-16T07:25:36.764Z EDGE y=68 dir=S dist=1 name=air
+2026-12-16T07:25:36.764Z EDGE y=68 dir=NE dist=2 name=air
+2026-12-16T07:25:36.764Z EDGE y=68 dir=SE dist=1 name=air
+2026-12-16T07:25:36.764Z EDGE y=68 dir=SW dist=1 name=air
+2026-12-16T07:25:36.764Z EDGE y=68 dir=NW dist=1 name=air
+2026-12-16T07:25:36.764Z EDGE_TABLE y=68 min=1 dir=E name=air
+2026-12-16T07:25:36.764Z EDGE_TABLE tunnelLevels1-2 min=1 dir=E dx,dz=1,0 y=1 name=air
+2026-12-16T07:25:36.764Z STATE saved (escape mode persist staircase): {"pos":{"x":1.7,"y":1,"z":1.51},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:25:36.765Z MODE chosen=staircase why=ray-artifact dist<=1 dir=E dug cells, not platform edge minTunnel=1(E/air) minY1=1(E/air) hasTunnelProg=false hasStairProg=false feetY=1
+2026-12-16T07:25:36.765Z STATE saved (stair start): {"pos":{"x":1.7,"y":1,"z":1.51},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:25:36.765Z STAIR start dirIdx=3 levels=0 pos={"x":1.7,"y":1,"z":1.51}
+2026-12-16T07:25:36.765Z STAIR try dir=S from=1,1,1 dest=1,2 stand@feetY=raw_iron_block feetCell@+1=raw_iron_block headCell@+2=raw_iron_block levels=0 inRun=0/2
+2026-12-16T07:25:36.766Z TOOL none suitable for raw_iron_block
+2026-12-16T07:25:37.028Z CHAT <KiloBot1> KiloBot: attempting Ender Dragon kill on this server. Wish me luck!
+2026-12-16T07:25:37.976Z CHAT [Skills] New update available! You are on version 2.4.0, latest version is 2.4.1
+2026-12-16T07:25:37.977Z CHAT [Skills] Download it on Modrinth: https://modrinth.com/plugin/uDdZAVls/version/hALUURBn
+2026-12-16T07:25:38.726Z CHAT <KiloHelper> Good luck, KiloBot1!! KiloHelper is here to assist — I will gear up, gather, fight and bring supplies for your dragon run. Tell me any task anytime! My pos -35, 62, 288.
+2026-12-16T07:26:02.020Z STAIR feetCell dig raw_iron_block @1,2,2 ok=true ms=25254
+2026-12-16T07:26:02.121Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.66,"y":1.95,"z":1.68} maxY=1.95 dest=1,2 startY=1
+2026-12-16T07:26:02.723Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.65,"y":1.87,"z":1.7} maxY=2.12 dest=1,2 startY=1
+2026-12-16T07:26:03.325Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.63,"y":1.49,"z":1.7} maxY=2.12 dest=1,2 startY=1
+2026-12-16T07:26:03.926Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.66,"y":1.95,"z":1.7} maxY=2.12 dest=1,2 startY=1
+2026-12-16T07:26:04.527Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.64,"y":1.72,"z":1.7} maxY=2.12 dest=1,2 startY=1
+2026-12-16T07:26:04.827Z STAIR pulseStep label=pulse1-walk sprint=false ok=false maxY=2.12 pos={"x":1.66,"y":1.49,"z":1.68} feetY 1->1
+2026-12-16T07:26:04.927Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.65,"y":1,"z":1.7} maxY=1.49 dest=1,2 startY=1
+2026-12-16T07:26:05.527Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.62,"y":1.02,"z":1.7} maxY=1.95 dest=1,2 startY=1
+2026-12-16T07:26:06.128Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.66,"y":1.49,"z":1.7} maxY=1.95 dest=1,2 startY=1
+2026-12-16T07:26:06.729Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.63,"y":1.25,"z":1.7} maxY=1.95 dest=1,2 startY=1
+2026-12-16T07:26:07.131Z STAIR pulseStep label=pulse1-sprint sprint=true ok=false maxY=1.95 pos={"x":1.66,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:26:07.131Z STAIR pulse1 dir=S ok=false pos={"x":1.66,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:26:07.131Z STAIR pulse1 failed headCell@+2=raw_iron_block digging if solid then pulse again
+2026-12-16T07:26:07.131Z TOOL none suitable for raw_iron_block
+2026-12-16T07:26:08.150Z CHAT KiloHelper left the game
+2026-12-16T07:26:12.339Z CHAT KiloHelper joined the game
+2026-12-16T07:26:14.177Z CHAT <KiloHelper> KiloBot1! KiloHelper here to assist you — follow/gather/fight/craft orders welcome. I am at (-25,62,288) with . Lets beat the dragon together!
+2026-12-16T07:26:15.823Z CHAT <KiloHelper> KiloBot1, I spawned in a lake — swimming to shore first, then gearing up solo for the dragon!
+2026-12-16T07:26:17.526Z CHAT <KiloHelper> Hi ViaVersion! KiloHelper here, assisting KiloBot1 on our dragon run. Good to see you!
+2026-12-16T07:26:19.174Z CHAT <KiloHelper> Hi Skills! KiloHelper here, assisting KiloBot1 on our dragon run. Good to see you!
+2026-12-16T07:26:26.776Z CHAT <KiloHelper> KiloBot1, HP20 food20 at (-13,63,305). If hostiles bother you, say 'help' and I will fight!
+2026-12-16T07:26:32.382Z STAIR headCell dig raw_iron_block @1,3,2 ok=true ms=25251
+2026-12-16T07:26:32.483Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.63,"y":1.95,"z":1.7} maxY=1.95 dest=1,2 startY=1
+2026-12-16T07:26:33.085Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.61,"y":1.95,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:26:33.686Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.66,"y":1,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:26:33.980Z CHAT <KiloHelper> KiloBot1, KiloHelper ready! Say follow to team up, or give me any task.
+2026-12-16T07:26:34.291Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.63,"y":1.52,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:26:34.892Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.66,"y":1,"z":1.68} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:26:35.192Z STAIR pulseStep label=pulse2-walk sprint=false ok=false maxY=2.20 pos={"x":1.66,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:26:35.292Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.56,"y":1.95,"z":1.7} maxY=1.95 dest=1,2 startY=1
+2026-12-16T07:26:35.892Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.54,"y":1.95,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:26:36.493Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.66,"y":1,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:26:37.093Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.58,"y":1.52,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:26:37.494Z STAIR pulseStep label=pulse2-sprint sprint=true ok=false maxY=2.20 pos={"x":1.66,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:26:37.494Z STAIR pulse2 dir=S ok=false pos={"x":1.66,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:26:37.494Z STAIR pulse2 failed headroom@+3=raw_iron_block digging if solid then pulse again
+2026-12-16T07:26:37.494Z TOOL none suitable for raw_iron_block
+2026-12-16T07:27:02.746Z STAIR headroomCell dig raw_iron_block @1,4,2 ok=true ms=25252
+2026-12-16T07:27:02.846Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":1.63,"y":1.95,"z":1.7} maxY=1.95 dest=1,2 startY=1
+2026-12-16T07:27:03.447Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":1.63,"y":1.52,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:27:04.050Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":1.61,"y":1.95,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:27:04.652Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":1.59,"y":2.2,"z":1.72} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:27:05.254Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":1.65,"y":1,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:27:05.554Z STAIR pulseStep label=pulse3-walk sprint=false ok=false maxY=2.20 pos={"x":1.66,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:27:05.656Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":1.56,"y":1.95,"z":1.7} maxY=1.95 dest=1,2 startY=1
+2026-12-16T07:27:06.261Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":1.54,"y":1.95,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:27:06.864Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":1.66,"y":1,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:27:07.467Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":1.58,"y":1.52,"z":1.7} maxY=2.20 dest=1,2 startY=1
+2026-12-16T07:27:07.867Z STAIR pulseStep label=pulse3-sprint sprint=true ok=false maxY=2.20 pos={"x":1.66,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:27:07.868Z STAIR pulse3 dir=S ok=false pos={"x":1.66,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:27:07.868Z STATE saved (stair stuck rotate): {"pos":{"x":1.66,"y":1,"z":1.68},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:27:07.868Z STAIR step failed rotate dirIdx=4 stuckStreak=1
+2026-12-16T07:27:07.868Z STAIR try dir=E from=1,1,1 dest=2,1 stand@feetY=raw_iron_block feetCell@+1=raw_iron_block headCell@+2=raw_iron_block levels=0 inRun=0/3
+2026-12-16T07:27:07.868Z TOOL none suitable for raw_iron_block
+2026-12-16T07:27:13.575Z CHAT <KiloHelper> KiloBot1, checking in — where are you? Share coords and I will come help.
+2026-12-16T07:27:33.119Z STAIR feetCell dig raw_iron_block @2,2,1 ok=true ms=25251
+2026-12-16T07:27:33.219Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.7,"y":1.95,"z":1.65} maxY=1.95 dest=2,1 startY=1
+2026-12-16T07:27:33.821Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.7,"y":1.52,"z":1.64} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:27:34.425Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.7,"y":2.2,"z":1.6} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:27:35.027Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.7,"y":1,"z":1.66} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:27:35.628Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":1.7,"y":1.95,"z":1.62} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:27:35.929Z STAIR pulseStep label=pulse1-walk sprint=false ok=false maxY=2.20 pos={"x":1.68,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:27:36.029Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.7,"y":1.95,"z":1.57} maxY=1.95 dest=2,1 startY=1
+2026-12-16T07:27:36.630Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.7,"y":1.95,"z":1.54} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:27:37.230Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.7,"y":1,"z":1.67} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:27:37.830Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.7,"y":1.52,"z":1.58} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:27:38.231Z STAIR pulseStep label=pulse1-sprint sprint=true ok=false maxY=2.20 pos={"x":1.68,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:27:38.231Z STAIR pulse1 dir=E ok=false pos={"x":1.68,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:27:38.231Z STAIR pulse1 failed headCell@+2=raw_iron_block digging if solid then pulse again
+2026-12-16T07:27:38.231Z TOOL none suitable for raw_iron_block
+2026-12-16T07:27:51.380Z CHAT KiloHelper was impaled by Drowned
+2026-12-16T07:27:53.225Z CHAT <KiloHelper> KiloBot1, I died! At (7,62,340). Respawning — I will regear and return to assist you.
+2026-12-16T07:27:54.877Z CHAT <KiloHelper> KiloBot1, I respawned and will regear fast to assist you.
+2026-12-16T07:27:56.522Z CHAT <KiloHelper> KiloBot1, team update — inventory: (empty). Dragon plan: gear up, eyes, stronghold, End beds.
+2026-12-16T07:28:03.483Z STAIR headCell dig raw_iron_block @2,3,1 ok=true ms=25252
+2026-12-16T07:28:03.584Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.7,"y":1.95,"z":1.64} maxY=1.95 dest=2,1 startY=1
+2026-12-16T07:28:04.184Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.7,"y":1.95,"z":1.62} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:28:04.784Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.7,"y":1,"z":1.67} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:28:05.385Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.7,"y":1.52,"z":1.64} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:28:05.987Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.72,"y":2.2,"z":1.6} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:28:06.287Z STAIR pulseStep label=pulse2-walk sprint=false ok=false maxY=2.20 pos={"x":1.68,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:28:06.387Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.7,"y":1.95,"z":1.57} maxY=1.95 dest=2,1 startY=1
+2026-12-16T07:28:06.989Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.7,"y":1.95,"z":1.54} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:28:07.592Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.7,"y":1,"z":1.67} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:28:08.194Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.7,"y":1,"z":1.66} maxY=2.20 dest=2,1 startY=1
+2026-12-16T07:28:08.596Z STAIR pulseStep label=pulse2-sprint sprint=true ok=false maxY=2.20 pos={"x":1.68,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:28:08.596Z STAIR pulse2 dir=E ok=false pos={"x":1.68,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:28:08.596Z STAIR pulse2 failed headroom@+3=raw_iron_block digging if solid then pulse again
+2026-12-16T07:28:08.596Z TOOL none suitable for raw_iron_block
+2026-12-16T07:28:11.751Z DIG failed raw_iron_block @2,4,1: dig raw_iron_block timeout after 3154ms
+2026-12-16T07:28:11.751Z STAIR headroomCell dig raw_iron_block @2,4,1 ok=false ms=3155
+2026-12-16T07:28:12.051Z STAIR pulseStep label=pulse3-walk sprint=false ok=false maxY=1.00 pos={"x":1.68,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:28:12.351Z STAIR pulseStep label=pulse3-sprint sprint=true ok=false maxY=1.00 pos={"x":1.68,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:28:12.352Z STAIR pulse3 dir=E ok=false pos={"x":1.68,"y":1,"z":1.68} feetY 1->1
+2026-12-16T07:28:12.352Z STATE saved (stair stuck rotate): {"pos":{"x":1.68,"y":1,"z":1.68},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:28:12.352Z STAIR step failed rotate dirIdx=5 stuckStreak=2
+2026-12-16T07:28:12.352Z ESCAPE2 v17 mode budget end mode=staircase (persisted tunnel/stair resumes next run) pos={"x":1.68,"y":1,"z":1.68} dimension=the_nether deaths=12
+2026-12-16T07:28:12.352Z STATE saved (v17 budget end resume): {"pos":{"x":1.68,"y":1,"z":1.68},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:28:12.352Z DIMENSION_GUARD escapeEnd failed/still wrong dimension=the_nether, aborting basics this run (guard persists next run)
+2026-12-16T07:28:12.353Z STATE saved (dimension guard abort): {"pos":{"x":1.68,"y":1,"z":1.68},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:28:12.353Z STATE saved (before quit phase=basics code=4): {"pos":{"x":1.68,"y":1,"z":1.68},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:28:12.353Z EXIT code=4 phase=basics
+2026-12-16T07:28:12.601Z BOT END reason=basics done

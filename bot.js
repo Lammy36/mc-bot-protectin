@@ -27,6 +27,13 @@ async function main() {
     return;
   }
 
+  try {
+    const displayBridge = require('./display-bridge');
+    displayBridge.init(bot);
+  } catch (e) {
+    console.error('Display bridge failed to initialize:', e);
+  }
+
   const guardian = new GuardianController({ bot, config, logger, registry });
   guardian.start();
 

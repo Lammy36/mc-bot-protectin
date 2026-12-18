@@ -1,9 +1,9 @@
 {
   "server": {
-    "host": "anhemdanlang.mcsh.gg",
-    "port": 25565,
-    "username": "meow",
-    "version": "1.21.11",
+    "host": "join.wrd.kr",
+    "port": 25634,
+    "username": "KiloBot1",
+    "version": false,
     "auth": "offline"
   },
   "guardian": {

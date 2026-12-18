@@ -1,0 +1,466 @@
+2026-12-16T07:33:41.641Z STATE saved (phase start basics): {"pos":{"x":0.36,"y":1,"z":1.31},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:33:41.642Z CONNECT KiloBot1 @ join.wrd.kr:25634 version=false auth=offline (survival-only, no server commands will be sent)
+2026-12-16T07:33:44.230Z CHAT [GSit] New version available: 3.9.0! Current version: 3.7.0! Download the latest version: https://www.spigotmc.org/resources/GSit.62325
+2026-12-16T07:33:44.235Z HEALTH health=20 food=20 pos={"x":0.36,"y":1,"z":1.31}
+2026-12-16T07:33:44.235Z CHAT Welcome, KiloBot1!
+2026-12-16T07:33:44.236Z CHAT Type /help for a list of commands.
+2026-12-16T07:33:44.236Z CHAT Type /list to see who else is online.
+2026-12-16T07:33:44.236Z CHAT Players online: 2 - World time: 8:31 PM
+2026-12-16T07:33:44.236Z CHAT You have no new mail.
+2026-12-16T07:33:44.237Z CHAT KiloBot1 joined the game
+2026-12-16T07:33:44.940Z CHAT [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3
+2026-12-16T07:33:45.040Z SPAWN pos={"x":0.36,"y":1,"z":1.31} health=20 food=20 dimension=the_nether gameMode=survival timeOfDay=0
+2026-12-16T07:33:45.040Z INVENTORY_BEFORE compass x1, golden_apple x1, honey_block x1
+2026-12-16T07:33:45.040Z ARMOR_BEFORE (no armor) held=honey_block
+2026-12-16T07:33:45.041Z ANNOUNCE sent (plain text)
+2026-12-16T07:33:45.041Z STATE saved (after spawn): {"pos":{"x":0.36,"y":1,"z":1.31},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:33:45.042Z BASICS v15 start budgetMs=165000 deadline=2026-12-16T07:36:30.042Z pos={"x":0.36,"y":1,"z":1.31} tod=0 health=20 food=20 home={"x":-62,"z":290} travel={"stage":2,"idx":10,"legs":10,"originPos":{"x":-10,"y":62,"z":346},"furthest":{"x":-250,"y":62,"z":265},"x":-300,"z":230} dimension=the_nether
+2026-12-16T07:33:45.042Z DIMENSION_GUARD at basics start dimension=the_nether phase=basics, running escapeOtherDimension
+2026-12-16T07:33:45.044Z ESCAPE2 start dimension=the_nether pos={"x":0.36,"y":1,"z":1.31} health=20 food=20 deathsBefore=12 entryCol=0,1
+2026-12-16T07:33:45.044Z EDGE_TABLE start origin=0,1 levels=1,2,31,50,68 mats=raw_iron_block|deepslate_tiles|deepslate_bricks|light_gray_concrete|honey_block|stone|obsidian capMs=25000
+2026-12-16T07:33:45.045Z EDGE y=1 dir=E dist=1 name=air
+2026-12-16T07:33:45.045Z EDGE y=1 dir=N dist=none<=96 name=-
+2026-12-16T07:33:45.046Z EDGE y=1 dir=W dist=none<=96 name=-
+2026-12-16T07:33:45.046Z EDGE y=1 dir=S dist=none<=96 name=-
+2026-12-16T07:33:45.047Z EDGE y=1 dir=NE dist=none<=96 name=-
+2026-12-16T07:33:45.048Z EDGE y=1 dir=SE dist=80 name=moss_block
+2026-12-16T07:33:45.049Z EDGE y=1 dir=SW dist=none<=96 name=-
+2026-12-16T07:33:45.050Z EDGE y=1 dir=NW dist=none<=96 name=-
+2026-12-16T07:33:45.051Z EDGE_TABLE y=1 min=1 dir=E name=air
+2026-12-16T07:33:45.051Z EDGE y=2 dir=E dist=1 name=air
+2026-12-16T07:33:45.051Z EDGE y=2 dir=N dist=1 name=air
+2026-12-16T07:33:45.051Z EDGE y=2 dir=W dist=1 name=air
+2026-12-16T07:33:45.051Z EDGE y=2 dir=S dist=none<=96 name=-
+2026-12-16T07:33:45.051Z EDGE y=2 dir=NE dist=none<=96 name=-
+2026-12-16T07:33:45.051Z EDGE y=2 dir=SE dist=1 name=air
+2026-12-16T07:33:45.052Z EDGE y=2 dir=SW dist=none<=96 name=-
+2026-12-16T07:33:45.052Z EDGE y=2 dir=NW dist=none<=96 name=-
+2026-12-16T07:33:45.052Z EDGE_TABLE y=2 min=1 dir=E name=air
+2026-12-16T07:33:45.052Z EDGE y=31 dir=E dist=none<=96 name=-
+2026-12-16T07:33:45.053Z EDGE y=31 dir=N dist=none<=96 name=-
+2026-12-16T07:33:45.053Z EDGE y=31 dir=W dist=none<=96 name=-
+2026-12-16T07:33:45.053Z EDGE y=31 dir=S dist=none<=96 name=-
+2026-12-16T07:33:45.053Z EDGE y=31 dir=NE dist=none<=96 name=-
+2026-12-16T07:33:45.053Z EDGE y=31 dir=SE dist=none<=96 name=-
+2026-12-16T07:33:45.054Z EDGE y=31 dir=SW dist=35 name=redstone_ore
+2026-12-16T07:33:45.054Z EDGE y=31 dir=NW dist=none<=96 name=-
+2026-12-16T07:33:45.054Z EDGE_TABLE y=31 min=35 dir=SW name=redstone_ore
+2026-12-16T07:33:45.054Z EDGE y=50 dir=E dist=none<=96 name=-
+2026-12-16T07:33:45.054Z EDGE y=50 dir=N dist=none<=96 name=-
+2026-12-16T07:33:45.055Z EDGE y=50 dir=W dist=none<=96 name=-
+2026-12-16T07:33:45.055Z EDGE y=50 dir=S dist=none<=96 name=-
+2026-12-16T07:33:45.055Z EDGE y=50 dir=NE dist=none<=96 name=-
+2026-12-16T07:33:45.056Z EDGE y=50 dir=SE dist=none<=96 name=-
+2026-12-16T07:33:45.056Z EDGE y=50 dir=SW dist=none<=96 name=-
+2026-12-16T07:33:45.056Z EDGE y=50 dir=NW dist=none<=96 name=-
+2026-12-16T07:33:45.056Z EDGE_TABLE y=50 min=none<=96/unknown
+2026-12-16T07:33:45.056Z EDGE y=68 dir=E dist=1 name=air
+2026-12-16T07:33:45.056Z EDGE y=68 dir=N dist=1 name=air
+2026-12-16T07:33:45.056Z EDGE y=68 dir=W dist=1 name=air
+2026-12-16T07:33:45.056Z EDGE y=68 dir=S dist=1 name=air
+2026-12-16T07:33:45.056Z EDGE y=68 dir=NE dist=2 name=air
+2026-12-16T07:33:45.056Z EDGE y=68 dir=SE dist=1 name=air
+2026-12-16T07:33:45.057Z EDGE y=68 dir=SW dist=1 name=air
+2026-12-16T07:33:45.057Z EDGE y=68 dir=NW dist=1 name=air
+2026-12-16T07:33:45.057Z EDGE_TABLE y=68 min=1 dir=E name=air
+2026-12-16T07:33:45.057Z EDGE_TABLE tunnelLevels1-2 min=1 dir=E dx,dz=1,0 y=1 name=air
+2026-12-16T07:33:45.057Z STATE saved (escape mode persist staircase): {"pos":{"x":0.36,"y":1,"z":1.31},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:33:45.057Z MODE chosen=staircase why=persisted minTunnel=1(E/air) minY1=1(E/air) hasTunnelProg=false hasStairProg=false feetY=1
+2026-12-16T07:33:45.057Z STAIR resume prefer pre-dug dir=N (was dirIdx=2) cells+1/+2 air, retrying step-up before fresh digs
+2026-12-16T07:33:45.058Z STATE saved (stair start): {"pos":{"x":0.36,"y":1,"z":1.31},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:33:45.058Z STAIR start dirIdx=1 levels=0 pos={"x":0.36,"y":1,"z":1.31}
+2026-12-16T07:33:45.058Z STAIR try dir=N from=0,1,1 dest=0,0 stand@feetY=raw_iron_block feetCell@+1=air headCell@+2=air levels=0 inRun=0/1
+2026-12-16T07:33:45.337Z CHAT <KiloBot1> KiloBot: attempting Ender Dragon kill on this server. Wish me luck!
+2026-12-16T07:33:45.426Z STAIR forcedMove pos={"x":0.36,"y":1,"z":1.4} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:45.759Z STAIR pulseStep backoffEnd label=pulse1-walk pos={"x":0.36,"y":1,"z":1.7} gap=0.40 yawDeg=180
+2026-12-16T07:33:45.809Z STAIR pulseStep approachEnd label=pulse1-walk pos={"x":0.38,"y":1,"z":1.57} gap=0.27 yawDeg=-6 vel={"x":0.01,"y":-0.08,"z":-0.07}
+2026-12-16T07:33:45.828Z STAIR forcedMove pos={"x":0.36,"y":1,"z":1.46} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:45.910Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.36,"y":1,"z":1.52} vel=-0.00,-0.08,0.03 og=true yawDeg=180 gap=0.22 maxY=1.00
+2026-12-16T07:33:46.011Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.39,"y":1.95,"z":1.4} vel=0.01,0.34,-0.05 og=false yawDeg=-8 gap=0.10 maxY=1.95
+2026-12-16T07:33:46.072Z CHAT <KiloHelper> Good luck, KiloBot1!! KiloHelper is here to assist — I will gear up, gather, fight and bring supplies for your dragon run. Tell me any task anytime! My pos -6, 62, 345.
+2026-12-16T07:33:46.111Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2.55,"z":1.3} vel=0.01,0.18,0.00 og=false yawDeg=-7 gap=0.00 maxY=2.55
+2026-12-16T07:33:46.211Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.44,"y":2.82,"z":1.3} vel=0.01,0.01,0.00 og=false yawDeg=-6 gap=0.00 maxY=2.82
+2026-12-16T07:33:46.270Z CHAT [Skills] New update available! You are on version 2.4.0, latest version is 2.4.1
+2026-12-16T07:33:46.270Z CHAT [Skills] Download it on Modrinth: https://modrinth.com/plugin/uDdZAVls/version/hALUURBn
+2026-12-16T07:33:46.312Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.47,"y":2.77,"z":1.3} vel=0.01,-0.14,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.82
+2026-12-16T07:33:46.328Z STAIR forcedMove pos={"x":0.4,"y":2.3,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:46.413Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.4,"y":2.22,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=353 gap=0.00 maxY=2.82
+2026-12-16T07:33:46.513Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2,"z":1.24} vel=0.00,-0.08,-0.03 og=true yawDeg=-7 gap=-0.06 maxY=2.82
+2026-12-16T07:33:46.614Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.43,"y":2.12,"z":1.02} vel=0.01,-0.16,-0.08 og=false yawDeg=-7 gap=-0.28 maxY=2.82
+2026-12-16T07:33:46.627Z STAIR forcedMove pos={"x":0.4,"y":2.3,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:46.715Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2.22,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=353 gap=0.00 maxY=2.82
+2026-12-16T07:33:46.815Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2,"z":1.24} vel=0.00,-0.08,-0.03 og=true yawDeg=-7 gap=-0.06 maxY=2.82
+2026-12-16T07:33:46.877Z STAIR forcedMove pos={"x":0.4,"y":2.3,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:46.915Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.4,"y":2.3,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=353 gap=0.00 maxY=2.82
+2026-12-16T07:33:47.015Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2.06,"z":1.28} vel=0.00,-0.23,-0.02 og=false yawDeg=-7 gap=-0.02 maxY=2.82
+2026-12-16T07:33:47.116Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.42,"y":2.2,"z":1.11} vel=0.01,-0.08,-0.07 og=false yawDeg=-7 gap=-0.19 maxY=2.82
+2026-12-16T07:33:47.128Z STAIR forcedMove pos={"x":0.4,"y":2.3,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:47.217Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2.22,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=353 gap=0.00 maxY=2.82
+2026-12-16T07:33:47.317Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2,"z":1.24} vel=0.00,-0.08,-0.03 og=true yawDeg=-7 gap=-0.06 maxY=2.82
+2026-12-16T07:33:47.378Z STAIR forcedMove pos={"x":0.4,"y":2.3,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:47.417Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.4,"y":2.3,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=353 gap=0.00 maxY=2.82
+2026-12-16T07:33:47.518Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2.06,"z":1.28} vel=0.00,-0.23,-0.02 og=false yawDeg=-7 gap=-0.02 maxY=2.82
+2026-12-16T07:33:47.618Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.42,"y":2.2,"z":1.11} vel=0.01,-0.08,-0.07 og=false yawDeg=-7 gap=-0.19 maxY=2.82
+2026-12-16T07:33:47.629Z STAIR forcedMove pos={"x":0.4,"y":2.3,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:47.718Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2.22,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=353 gap=0.00 maxY=2.82
+2026-12-16T07:33:47.722Z CHAT <KiloHelper> Hey KiloBot1! KiloHelper here, ready to assist you. I have dirtx1. Say follow/gather/craft/fight anytime.
+2026-12-16T07:33:47.819Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2,"z":1.24} vel=0.00,-0.08,-0.03 og=true yawDeg=-7 gap=-0.06 maxY=2.82
+2026-12-16T07:33:47.879Z STAIR forcedMove pos={"x":0.4,"y":2.3,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:47.919Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.4,"y":2.3,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=353 gap=0.00 maxY=2.82
+2026-12-16T07:33:48.019Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.41,"y":2.06,"z":1.28} vel=0.00,-0.23,-0.02 og=false yawDeg=-7 gap=-0.02 maxY=2.82
+2026-12-16T07:33:48.320Z STAIR pulseStep label=pulse1-walk sprint=false jumpGap=0.6 ok=false maxY=2.82 minGap=-0.28 pos={"x":0.4,"y":1.83,"z":1.31} feetY 1->1
+2026-12-16T07:33:48.786Z STAIR forcedMove pos={"x":0.4,"y":1,"z":1.57} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:49.023Z STAIR pulseStep backoffEnd label=pulse1-sprint pos={"x":0.4,"y":1,"z":1.7} gap=0.40 yawDeg=180
+2026-12-16T07:33:49.073Z STAIR pulseStep approachEnd label=pulse1-sprint pos={"x":0.41,"y":1,"z":1.57} gap=0.27 yawDeg=-5 vel={"x":0.01,"y":-0.08,"z":-0.07}
+2026-12-16T07:33:49.130Z STAIR forcedMove pos={"x":0.4,"y":1,"z":1.63} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:49.173Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.4,"y":1,"z":1.65} vel=-0.00,-0.08,0.02 og=false yawDeg=180 gap=0.35 maxY=1.83
+2026-12-16T07:33:49.274Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.43,"y":1.52,"z":1.33} vel=0.02,0.43,-0.18 og=false yawDeg=-5 gap=0.03 maxY=1.83
+2026-12-16T07:33:49.374Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.47,"y":2.3,"z":1.3} vel=0.02,0.26,0.00 og=false yawDeg=-5 gap=0.00 maxY=2.30
+2026-12-16T07:33:49.474Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.5,"y":2.73,"z":1.3} vel=0.02,0.09,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.73
+2026-12-16T07:33:49.531Z STAIR forcedMove pos={"x":0.43,"y":1.52,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:49.574Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.43,"y":1.52,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=355 gap=0.00 maxY=2.73
+2026-12-16T07:33:49.675Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.29,"z":1.3} vel=0.00,-0.23,0.00 og=false yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:49.776Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:49.780Z STAIR forcedMove pos={"x":0.43,"y":1.52,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:49.876Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.44,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=355 gap=0.00 maxY=2.73
+2026-12-16T07:33:49.976Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.06,"z":1.3} vel=0.00,-0.30,0.00 og=false yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.032Z STAIR forcedMove pos={"x":0.43,"y":1.52,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:50.076Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.43,"y":1.52,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=355 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.177Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.29,"z":1.3} vel=0.00,-0.23,0.00 og=false yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.278Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.281Z STAIR forcedMove pos={"x":0.43,"y":1.52,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:50.379Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.44,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=355 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.480Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.06,"z":1.3} vel=0.00,-0.30,0.00 og=false yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.535Z STAIR forcedMove pos={"x":0.43,"y":1.52,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:50.581Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.43,"y":1.52,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=355 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.682Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.29,"z":1.3} vel=0.00,-0.23,0.00 og=false yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.782Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.783Z STAIR forcedMove pos={"x":0.43,"y":1.52,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:50.883Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.44,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=355 gap=0.00 maxY=2.73
+2026-12-16T07:33:50.984Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.06,"z":1.3} vel=0.00,-0.30,0.00 og=false yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:51.034Z STAIR forcedMove pos={"x":0.43,"y":1.52,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:51.084Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.43,"y":1.52,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=355 gap=0.00 maxY=2.73
+2026-12-16T07:33:51.184Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1.29,"z":1.3} vel=0.00,-0.23,0.00 og=false yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:51.284Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.44,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-5 gap=0.00 maxY=2.73
+2026-12-16T07:33:51.585Z STAIR pulseStep label=pulse1-sprint sprint=true jumpGap=1.05 ok=false maxY=2.73 minGap=0.00 pos={"x":0.43,"y":1,"z":1.33} feetY 1->1
+2026-12-16T07:33:51.585Z STAIR pulse1 dir=N ok=false pos={"x":0.43,"y":1,"z":1.33} feetY 1->1
+2026-12-16T07:33:51.585Z STAIR pulse1 failed headCell@+2=air digging if solid then pulse again
+2026-12-16T07:33:51.937Z STAIR forcedMove pos={"x":0.43,"y":1,"z":1.57} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:52.286Z STAIR pulseStep backoffEnd label=pulse2-walk pos={"x":0.5,"y":1,"z":1.3} gap=0.00 yawDeg=355
+2026-12-16T07:33:52.337Z STAIR forcedMove pos={"x":0.43,"y":1,"z":1.52} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:52.337Z STAIR pulseStep approachEnd label=pulse2-walk pos={"x":0.43,"y":1,"z":1.52} gap=0.22 yawDeg=355 vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:52.438Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.44,"y":1,"z":1.46} vel=0.00,-0.08,-0.03 og=true yawDeg=-4 gap=0.16 maxY=1.00
+2026-12-16T07:33:52.538Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.95,"z":1.3} vel=0.00,0.34,0.00 og=false yawDeg=-4 gap=0.00 maxY=1.95
+2026-12-16T07:33:52.638Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.46,"y":2.55,"z":1.3} vel=0.01,0.18,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:52.737Z STAIR forcedMove pos={"x":0.44,"y":1.52,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:52.738Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.44,"y":1.52,"z":1.33} vel=0.00,0.00,0.00 og=false yawDeg=356 gap=0.03 maxY=2.55
+2026-12-16T07:33:52.839Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.44,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:52.940Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.06,"z":1.3} vel=0.00,-0.30,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:53.038Z STAIR forcedMove pos={"x":0.44,"y":1.52,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:53.041Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.44,"y":1.52,"z":1.31} vel=0.00,0.00,0.00 og=false yawDeg=356 gap=0.01 maxY=2.55
+2026-12-16T07:33:53.140Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.44,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:53.241Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.06,"z":1.3} vel=0.00,-0.30,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:53.289Z STAIR forcedMove pos={"x":0.44,"y":1.52,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:53.341Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.52,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=356 gap=0.00 maxY=2.55
+2026-12-16T07:33:53.441Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.29,"z":1.3} vel=0.00,-0.23,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:53.539Z STAIR forcedMove pos={"x":0.44,"y":1.52,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:53.542Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.44,"y":1.52,"z":1.31} vel=0.00,0.00,0.00 og=false yawDeg=356 gap=0.01 maxY=2.55
+2026-12-16T07:33:53.643Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.44,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:53.743Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.06,"z":1.3} vel=0.00,-0.30,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:53.789Z STAIR forcedMove pos={"x":0.44,"y":1.52,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:53.843Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.52,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=356 gap=0.00 maxY=2.55
+2026-12-16T07:33:53.943Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.29,"z":1.3} vel=0.00,-0.23,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:54.040Z STAIR forcedMove pos={"x":0.44,"y":1.52,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:54.044Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.44,"y":1.52,"z":1.31} vel=0.00,0.00,0.00 og=false yawDeg=356 gap=0.01 maxY=2.55
+2026-12-16T07:33:54.145Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.44,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:54.245Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.06,"z":1.3} vel=0.00,-0.30,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:54.292Z STAIR forcedMove pos={"x":0.44,"y":1.52,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:54.345Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.52,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=356 gap=0.00 maxY=2.55
+2026-12-16T07:33:54.445Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.45,"y":1.29,"z":1.3} vel=0.00,-0.23,0.00 og=false yawDeg=-4 gap=0.00 maxY=2.55
+2026-12-16T07:33:54.540Z STAIR forcedMove pos={"x":0.44,"y":1.52,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:54.546Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.44,"y":1.52,"z":1.31} vel=0.00,0.00,0.00 og=false yawDeg=356 gap=0.01 maxY=2.55
+2026-12-16T07:33:54.847Z STAIR pulseStep label=pulse2-walk sprint=false jumpGap=0.6 ok=false maxY=2.55 minGap=0.00 pos={"x":0.44,"y":1,"z":1.31} feetY 1->1
+2026-12-16T07:33:55.192Z STAIR forcedMove pos={"x":0.44,"y":1,"z":1.56} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:55.550Z STAIR pulseStep backoffEnd label=pulse2-sprint pos={"x":0.5,"y":1,"z":1.3} gap=0.00 yawDeg=356
+2026-12-16T07:33:55.591Z STAIR forcedMove pos={"x":0.45,"y":1,"z":1.5} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:55.600Z STAIR pulseStep approachEnd label=pulse2-sprint pos={"x":0.45,"y":1,"z":1.5} gap=0.20 yawDeg=356 vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:55.701Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.45,"y":1,"z":1.43} vel=0.00,-0.08,-0.04 og=true yawDeg=-3 gap=0.13 maxY=1.00
+2026-12-16T07:33:55.801Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.48,"y":1.95,"z":1.3} vel=0.01,0.34,0.00 og=false yawDeg=-3 gap=0.00 maxY=1.95
+2026-12-16T07:33:55.901Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.5,"y":2.55,"z":1.3} vel=0.01,0.18,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:33:55.947Z STAIR forcedMove pos={"x":0.45,"y":1,"z":1.48} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:56.001Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.45,"y":1,"z":1.45} vel=0.00,-0.08,-0.02 og=false yawDeg=357 gap=0.15 maxY=2.55
+2026-12-16T07:33:56.102Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.47,"y":1.52,"z":1.3} vel=0.01,0.43,0.00 og=false yawDeg=-3 gap=0.00 maxY=2.55
+2026-12-16T07:33:56.203Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.49,"y":2.3,"z":1.3} vel=0.01,0.26,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:33:56.294Z STAIR forcedMove pos={"x":0.45,"y":1,"z":1.45} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:56.303Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.45,"y":1,"z":1.45} vel=0.00,0.00,0.00 og=false yawDeg=357 gap=0.15 maxY=2.55
+2026-12-16T07:33:56.404Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.45,"y":1,"z":1.38} vel=0.00,-0.08,-0.04 og=true yawDeg=-3 gap=0.08 maxY=2.55
+2026-12-16T07:33:56.505Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.48,"y":1.95,"z":1.3} vel=0.01,0.34,0.00 og=false yawDeg=-3 gap=0.00 maxY=2.55
+2026-12-16T07:33:56.606Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.5,"y":2.55,"z":1.3} vel=0.01,0.18,0.00 og=false yawDeg=-1 gap=0.00 maxY=2.55
+2026-12-16T07:33:56.646Z STAIR forcedMove pos={"x":0.45,"y":1,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:56.706Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.45,"y":1,"z":1.4} vel=0.00,-0.08,-0.02 og=false yawDeg=357 gap=0.10 maxY=2.55
+2026-12-16T07:33:56.806Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.47,"y":1.52,"z":1.3} vel=0.01,0.43,0.00 og=false yawDeg=-3 gap=0.00 maxY=2.55
+2026-12-16T07:33:56.906Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.49,"y":2.3,"z":1.3} vel=0.01,0.26,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:33:56.999Z STAIR forcedMove pos={"x":0.45,"y":1,"z":1.4} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:57.006Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.45,"y":1,"z":1.4} vel=0.00,0.00,0.00 og=false yawDeg=357 gap=0.10 maxY=2.55
+2026-12-16T07:33:57.106Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.46,"y":1,"z":1.33} vel=0.00,-0.08,-0.04 og=true yawDeg=-3 gap=0.03 maxY=2.55
+2026-12-16T07:33:57.207Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.48,"y":1.95,"z":1.3} vel=0.01,0.34,0.00 og=false yawDeg=-3 gap=0.00 maxY=2.55
+2026-12-16T07:33:57.307Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.51,"y":2.55,"z":1.3} vel=0.01,0.18,0.00 og=false yawDeg=-1 gap=0.00 maxY=2.55
+2026-12-16T07:33:57.350Z STAIR forcedMove pos={"x":0.45,"y":1,"z":1.38} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:57.407Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.46,"y":1,"z":1.35} vel=0.00,-0.08,-0.02 og=false yawDeg=357 gap=0.05 maxY=2.55
+2026-12-16T07:33:57.507Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.47,"y":1.52,"z":1.3} vel=0.01,0.43,0.00 og=false yawDeg=-3 gap=0.00 maxY=2.55
+2026-12-16T07:33:57.608Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.49,"y":2.3,"z":1.3} vel=0.01,0.26,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:33:57.700Z STAIR forcedMove pos={"x":0.46,"y":1,"z":1.35} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:33:57.708Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.46,"y":1,"z":1.35} vel=0.00,0.00,0.00 og=false yawDeg=357 gap=0.05 maxY=2.55
+2026-12-16T07:33:57.808Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.46,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-3 gap=0.00 maxY=2.55
+2026-12-16T07:33:58.109Z STAIR pulseStep label=pulse2-sprint sprint=true jumpGap=1.05 ok=false maxY=2.55 minGap=0.00 pos={"x":0.46,"y":1,"z":1.32} feetY 1->1
+2026-12-16T07:33:58.109Z STAIR pulse2 dir=N ok=false pos={"x":0.46,"y":1,"z":1.32} feetY 1->1
+2026-12-16T07:34:00.470Z CHAT <KiloHelper> KiloBot1, checking in — where are you? Share coords and I will come help.
+2026-12-16T07:34:10.417Z STAIR pfStep label=pf-after-pulse2 ok=false err=pfStep pf-after-pulse2 timeout after 12000ms ms=12308 pos={"x":0.49,"y":2.3,"z":1.3} feetY 1->2
+2026-12-16T07:34:10.417Z STAIR pulse2 failed headroom@+3=raw_iron_block digging if solid then pulse again
+2026-12-16T07:34:10.418Z TOOL none suitable for raw_iron_block
+2026-12-16T07:34:21.616Z CHAT KiloHelper has made the advancement [Monster Hunter]
+2026-12-16T07:34:32.870Z CHAT <KiloHelper> KiloBot1, need anything? I can follow you, bring food, gather iron/diamond, or craft gear. Tell me!
+2026-12-16T07:34:34.519Z CHAT <KiloHelper> KiloBot1, night + hostiles — I am digging in for shelter until dawn, then back to work for you!
+2026-12-16T07:34:36.171Z CHAT <KiloHelper> KiloBot1, night by the lake — moving inland to dry ground to shelter until dawn.
+2026-12-16T07:34:50.420Z DIG failed raw_iron_block @0,4,0: dig raw_iron_block timeout after 40000ms
+2026-12-16T07:34:50.420Z STAIR headroomCell dig raw_iron_block @0,4,0 ok=false ms=40002
+2026-12-16T07:34:50.771Z STAIR forcedMove pos={"x":0.46,"y":1,"z":1.42} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:50.869Z CHAT <KiloHelper> KiloBot1, still by the lake — tower-sheltering on a pillar until dawn.
+2026-12-16T07:34:51.121Z STAIR pulseStep backoffEnd label=pulse3-walk pos={"x":0.46,"y":1,"z":1.7} gap=0.40 yawDeg=180
+2026-12-16T07:34:51.171Z STAIR pulseStep approachEnd label=pulse3-walk pos={"x":0.46,"y":1,"z":1.57} gap=0.27 yawDeg=-2 vel={"x":0,"y":-0.08,"z":-0.07}
+2026-12-16T07:34:51.174Z STAIR forcedMove pos={"x":0.46,"y":1,"z":1.48} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:51.271Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.46,"y":1,"z":1.54} vel=-0.00,-0.08,0.03 og=true yawDeg=180 gap=0.24 maxY=1.00
+2026-12-16T07:34:51.371Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.46,"y":1.95,"z":1.42} vel=0.00,0.34,-0.05 og=false yawDeg=-2 gap=0.12 maxY=1.95
+2026-12-16T07:34:51.471Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.46,"y":2.55,"z":1.3} vel=0.00,0.18,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:34:51.571Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":2.82,"z":1.3} vel=0.00,0.01,0.00 og=false yawDeg=-3 gap=0.00 maxY=2.82
+2026-12-16T07:34:51.672Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":2.77,"z":1.3} vel=0.00,-0.14,0.00 og=false yawDeg=-3 gap=0.00 maxY=2.82
+2026-12-16T07:34:51.672Z STAIR forcedMove pos={"x":0.46,"y":2.3,"z":1.35} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:51.772Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.46,"y":2.22,"z":1.41} vel=-0.00,-0.16,0.03 og=false yawDeg=180 gap=0.11 maxY=2.82
+2026-12-16T07:34:51.873Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.46,"y":1.83,"z":1.41} vel=0.00,-0.30,-0.01 og=false yawDeg=-2 gap=0.11 maxY=2.82
+2026-12-16T07:34:51.974Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.15,"z":1.35} vel=0.00,-0.45,-0.04 og=false yawDeg=-2 gap=0.05 maxY=2.82
+2026-12-16T07:34:52.074Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.52,"z":1.3} vel=0.00,0.43,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.82
+2026-12-16T07:34:52.174Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":2.3,"z":1.3} vel=0.00,0.26,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.82
+2026-12-16T07:34:52.227Z STAIR forcedMove pos={"x":0.47,"y":1.15,"z":1.35} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:52.274Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.15,"z":1.33} vel=0.00,-0.08,-0.02 og=false yawDeg=358 gap=0.03 maxY=2.82
+2026-12-16T07:34:52.374Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-2 gap=0.00 maxY=2.82
+2026-12-16T07:34:52.474Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.95,"z":1.3} vel=0.00,0.34,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.82
+2026-12-16T07:34:52.528Z STAIR forcedMove pos={"x":0.47,"y":1.15,"z":1.33} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:52.575Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.15,"z":1.31} vel=0.00,-0.08,-0.02 og=false yawDeg=358 gap=0.01 maxY=2.82
+2026-12-16T07:34:52.675Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-2 gap=0.00 maxY=2.82
+2026-12-16T07:34:52.777Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.95,"z":1.3} vel=0.00,0.34,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.82
+2026-12-16T07:34:52.825Z STAIR forcedMove pos={"x":0.47,"y":1.15,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:52.877Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.15,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=358 gap=0.00 maxY=2.82
+2026-12-16T07:34:52.978Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-2 gap=0.00 maxY=2.82
+2026-12-16T07:34:53.074Z STAIR forcedMove pos={"x":0.47,"y":1.15,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:53.078Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.15,"z":1.31} vel=0.00,0.00,0.00 og=false yawDeg=358 gap=0.01 maxY=2.82
+2026-12-16T07:34:53.178Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.07,"z":1.3} vel=0.00,-0.16,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.82
+2026-12-16T07:34:53.278Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.52,"z":1.3} vel=0.00,0.43,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.82
+2026-12-16T07:34:53.324Z STAIR forcedMove pos={"x":0.47,"y":1.15,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:53.378Z STAIR pulseStep sample label=pulse3-walk sprint=false pos={"x":0.47,"y":1.15,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=358 gap=0.00 maxY=2.82
+2026-12-16T07:34:53.679Z STAIR pulseStep label=pulse3-walk sprint=false jumpGap=0.6 ok=false maxY=2.82 minGap=0.00 pos={"x":0.47,"y":1.07,"z":1.31} feetY 1->1
+2026-12-16T07:34:54.075Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.6} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:54.379Z STAIR pulseStep backoffEnd label=pulse3-sprint pos={"x":0.47,"y":1,"z":1.7} gap=0.40 yawDeg=180
+2026-12-16T07:34:54.425Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.66} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:54.429Z STAIR pulseStep approachEnd label=pulse3-sprint pos={"x":0.47,"y":1,"z":1.66} gap=0.36 yawDeg=180 vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:54.529Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.59} vel=0.00,-0.08,-0.04 og=true yawDeg=-2 gap=0.29 maxY=1.07
+2026-12-16T07:34:54.630Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.48,"y":1.95,"z":1.3} vel=0.01,0.34,0.00 og=false yawDeg=-2 gap=0.00 maxY=1.95
+2026-12-16T07:34:54.731Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.5,"y":2.55,"z":1.3} vel=0.01,0.18,0.00 og=false yawDeg=-1 gap=0.00 maxY=2.55
+2026-12-16T07:34:54.776Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.63} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:54.831Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.61} vel=0.00,-0.08,-0.02 og=false yawDeg=358 gap=0.31 maxY=2.55
+2026-12-16T07:34:54.932Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.48,"y":1.52,"z":1.3} vel=0.01,0.43,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:34:55.032Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.49,"y":2.3,"z":1.3} vel=0.01,0.26,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:34:55.127Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.61} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:55.132Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.61} vel=0.00,0.00,0.00 og=false yawDeg=358 gap=0.31 maxY=2.55
+2026-12-16T07:34:55.232Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.54} vel=0.00,-0.08,-0.04 og=true yawDeg=-2 gap=0.24 maxY=2.55
+2026-12-16T07:34:55.332Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.49,"y":1.95,"z":1.3} vel=0.01,0.34,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:34:55.432Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.5,"y":2.55,"z":1.3} vel=0.01,0.18,0.00 og=false yawDeg=-1 gap=0.00 maxY=2.55
+2026-12-16T07:34:55.478Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.58} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:55.533Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.56} vel=0.00,-0.08,-0.02 og=false yawDeg=358 gap=0.26 maxY=2.55
+2026-12-16T07:34:55.634Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.48,"y":1.52,"z":1.3} vel=0.01,0.43,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:34:55.734Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.49,"y":2.3,"z":1.3} vel=0.01,0.26,0.00 og=false yawDeg=-1 gap=0.00 maxY=2.55
+2026-12-16T07:34:55.828Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.56} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:55.834Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.56} vel=0.00,0.00,0.00 og=false yawDeg=358 gap=0.26 maxY=2.55
+2026-12-16T07:34:55.934Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.48} vel=0.00,-0.08,-0.04 og=true yawDeg=-2 gap=0.18 maxY=2.55
+2026-12-16T07:34:56.035Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.49,"y":1.95,"z":1.3} vel=0.01,0.34,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:34:56.135Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.5,"y":2.55,"z":1.3} vel=0.01,0.18,0.00 og=false yawDeg=-1 gap=0.00 maxY=2.55
+2026-12-16T07:34:56.179Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.53} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:56.235Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.51} vel=0.00,-0.08,-0.02 og=false yawDeg=358 gap=0.21 maxY=2.55
+2026-12-16T07:34:56.335Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.48,"y":1.52,"z":1.3} vel=0.01,0.43,0.00 og=false yawDeg=-2 gap=0.00 maxY=2.55
+2026-12-16T07:34:56.436Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.49,"y":2.3,"z":1.3} vel=0.01,0.26,0.00 og=false yawDeg=-1 gap=0.00 maxY=2.55
+2026-12-16T07:34:56.531Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.51} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:34:56.536Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.51} vel=0.00,0.00,0.00 og=false yawDeg=358 gap=0.21 maxY=2.55
+2026-12-16T07:34:56.636Z STAIR pulseStep sample label=pulse3-sprint sprint=true pos={"x":0.47,"y":1,"z":1.43} vel=0.00,-0.08,-0.04 og=true yawDeg=-2 gap=0.13 maxY=2.55
+2026-12-16T07:34:56.936Z STAIR pulseStep label=pulse3-sprint sprint=true jumpGap=1.05 ok=false maxY=2.55 minGap=0.00 pos={"x":0.47,"y":1,"z":1.34} feetY 1->1
+2026-12-16T07:35:09.238Z STAIR pfStep label=pf-after-pulse3 ok=false err=pfStep pf-after-pulse3 timeout after 12000ms ms=12301 pos={"x":0.48,"y":1,"z":1.3} feetY 1->1
+2026-12-16T07:35:09.238Z STAIR pulse3 dir=N ok=false pos={"x":0.48,"y":1,"z":1.3} feetY 1->1
+2026-12-16T07:35:09.238Z STATE saved (stair stuck rotate): {"pos":{"x":0.48,"y":1,"z":1.3},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:35:09.238Z STAIR step failed rotate dirIdx=2 stuckStreak=1
+2026-12-16T07:35:09.239Z STAIR try dir=W from=0,1,1 dest=-1,1 stand@feetY=raw_iron_block feetCell@+1=air headCell@+2=raw_iron_block levels=0 inRun=0/2
+2026-12-16T07:35:09.408Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.32} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:09.540Z STAIR pulseStep backoffEnd label=pulse1-walk pos={"x":0.49,"y":1.52,"z":1.3} gap=0.19 yawDeg=-1
+2026-12-16T07:35:09.590Z STAIR pulseStep approachEnd label=pulse1-walk pos={"x":0.47,"y":1.95,"z":1.31} gap=0.17 yawDeg=-2 vel={"x":-0.02,"y":0.34,"z":0}
+2026-12-16T07:35:09.661Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.32} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:09.691Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.47,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=-2 gap=0.17 maxY=1.00
+2026-12-16T07:35:09.792Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.46,"y":1.52,"z":1.3} vel=0.00,0.43,0.00 og=false yawDeg=-3 gap=0.16 maxY=1.52
+2026-12-16T07:35:09.893Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.42,"y":2.3,"z":1.3} vel=-0.01,0.26,0.00 og=false yawDeg=-6 gap=0.12 maxY=2.30
+2026-12-16T07:35:09.912Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.32} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:09.994Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.48,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-2 gap=0.18 maxY=2.30
+2026-12-16T07:35:10.094Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.33,"y":1.95,"z":1.31} vel=-0.04,0.34,-0.01 og=false yawDeg=-12 gap=0.03 maxY=2.30
+2026-12-16T07:35:10.194Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.31,"y":2.55,"z":1.3} vel=0.01,0.18,0.00 og=false yawDeg=-14 gap=0.01 maxY=2.55
+2026-12-16T07:35:10.196Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.32} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:10.294Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.48,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-2 gap=0.18 maxY=2.55
+2026-12-16T07:35:10.395Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.33,"y":1.95,"z":1.31} vel=-0.04,0.34,-0.01 og=false yawDeg=-12 gap=0.03 maxY=2.55
+2026-12-16T07:35:10.458Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.32} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:10.496Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.47,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=false yawDeg=-2 gap=0.17 maxY=2.55
+2026-12-16T07:35:10.596Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.46,"y":1.52,"z":1.3} vel=0.00,0.43,0.00 og=false yawDeg=-3 gap=0.16 maxY=2.55
+2026-12-16T07:35:10.669Z CHAT <KiloHelper> KiloBot1, night + hostiles — I am digging in for shelter until dawn, then back to work for you!
+2026-12-16T07:35:10.697Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.42,"y":2.3,"z":1.3} vel=-0.01,0.26,0.00 og=false yawDeg=-6 gap=0.12 maxY=2.55
+2026-12-16T07:35:10.713Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.32} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:10.797Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.48,"y":1,"z":1.3} vel=0.00,-0.08,0.00 og=true yawDeg=-2 gap=0.18 maxY=2.55
+2026-12-16T07:35:10.898Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.33,"y":1.95,"z":1.31} vel=-0.04,0.34,-0.01 og=false yawDeg=-12 gap=0.03 maxY=2.55
+2026-12-16T07:35:10.971Z STAIR forcedMove pos={"x":0.47,"y":1,"z":1.32} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:10.998Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.47,"y":1,"z":1.32} vel=0.00,0.00,0.00 og=false yawDeg=358 gap=0.17 maxY=2.55
+2026-12-16T07:35:11.099Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.44,"y":1,"z":1.3} vel=-0.01,-0.08,0.00 og=true yawDeg=-4 gap=0.14 maxY=2.55
+2026-12-16T07:35:11.200Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.33,"y":1.95,"z":1.32} vel=0.00,0.34,0.00 og=false yawDeg=-12 gap=0.03 maxY=2.55
+2026-12-16T07:35:11.300Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.3,"y":2.55,"z":1.33} vel=0.00,0.18,0.01 og=false yawDeg=102 gap=0.00 maxY=2.55
+2026-12-16T07:35:11.319Z STAIR forcedMove pos={"x":0.45,"y":1,"z":1.32} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:11.400Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.43,"y":1,"z":1.32} vel=-0.02,-0.08,-0.00 og=false yawDeg=84 gap=0.13 maxY=2.55
+2026-12-16T07:35:11.500Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.3,"y":1.52,"z":1.34} vel=0.00,0.43,0.01 og=false yawDeg=101 gap=0.00 maxY=2.55
+2026-12-16T07:35:11.600Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.3,"y":2.3,"z":1.38} vel=0.00,0.26,0.02 og=false yawDeg=101 gap=0.00 maxY=2.55
+2026-12-16T07:35:11.701Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.3,"y":2.73,"z":1.42} vel=0.00,0.09,0.02 og=false yawDeg=99 gap=0.00 maxY=2.73
+2026-12-16T07:35:11.711Z STAIR forcedMove pos={"x":0.43,"y":1,"z":1.32} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:11.802Z STAIR pulseStep sample label=pulse1-walk sprint=false pos={"x":0.38,"y":1,"z":1.31} vel=-0.03,-0.08,-0.00 og=true yawDeg=84 gap=0.08 maxY=2.73
+2026-12-16T07:35:12.102Z STAIR pulseStep label=pulse1-walk sprint=false jumpGap=0.6 ok=false maxY=2.73 minGap=0.00 pos={"x":0.31,"y":1,"z":1.31} feetY 1->1
+2026-12-16T07:35:12.318Z CHAT <KiloHelper> KiloBot1, night by the lake — moving inland to dry ground to shelter until dawn.
+2026-12-16T07:35:12.505Z STAIR pulseStep backoffEnd label=pulse1-sprint pos={"x":1.7,"y":1,"z":1.31} gap=1.40 yawDeg=-90
+2026-12-16T07:35:12.656Z STAIR pulseStep approachEnd label=pulse1-sprint pos={"x":1.14,"y":1,"z":1.36} gap=0.84 yawDeg=95 vel={"x":-0.13,"y":-0.08,"z":0.01}
+2026-12-16T07:35:12.707Z STAIR forcedMove pos={"x":1.56,"y":1,"z":1.31} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:12.756Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.59,"y":1,"z":1.31} vel=0.02,-0.08,-0.00 og=false yawDeg=270 gap=1.29 maxY=1.00
+2026-12-16T07:35:12.857Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":1.26,"y":1.52,"z":1.34} vel=-0.18,0.43,0.02 og=false yawDeg=95 gap=0.96 maxY=1.52
+2026-12-16T07:35:12.958Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.85,"y":2.2,"z":1.38} vel=-0.19,-0.08,0.02 og=false yawDeg=95 gap=0.55 maxY=2.20
+2026-12-16T07:35:13.058Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.41,"y":1.97,"z":1.42} vel=-0.20,-0.23,0.02 og=false yawDeg=95 gap=0.11 maxY=2.20
+2026-12-16T07:35:13.158Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.43,"z":1.46} vel=0.00,-0.38,0.02 og=false yawDeg=95 gap=0.00 maxY=2.20
+2026-12-16T07:35:13.258Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1,"z":1.5} vel=0.00,-0.08,0.02 og=true yawDeg=93 gap=0.00 maxY=2.20
+2026-12-16T07:35:13.313Z STAIR forcedMove pos={"x":0.41,"y":1.97,"z":1.42} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:13.358Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.43,"y":1.97,"z":1.42} vel=0.02,-0.08,-0.00 og=false yawDeg=270 gap=0.13 maxY=2.20
+2026-12-16T07:35:13.458Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.4,"y":1.73,"z":1.42} vel=-0.02,-0.23,0.00 og=false yawDeg=95 gap=0.10 maxY=2.20
+2026-12-16T07:35:13.558Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.2,"z":1.43} vel=0.00,-0.38,0.00 og=false yawDeg=95 gap=0.00 maxY=2.20
+2026-12-16T07:35:13.659Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.52,"z":1.46} vel=0.00,0.43,0.02 og=false yawDeg=95 gap=0.00 maxY=2.20
+2026-12-16T07:35:13.760Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":2.3,"z":1.49} vel=0.00,0.26,0.02 og=false yawDeg=93 gap=0.00 maxY=2.30
+2026-12-16T07:35:13.764Z STAIR forcedMove pos={"x":0.36,"y":1.5,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:13.860Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.42,"z":1.43} vel=0.00,-0.16,0.00 og=false yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:13.960Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.04,"z":1.44} vel=0.00,-0.30,0.00 og=false yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:14.061Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.52,"z":1.46} vel=0.00,0.43,0.01 og=false yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:14.061Z STAIR forcedMove pos={"x":0.33,"y":1.5,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:14.161Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.42,"z":1.43} vel=0.00,-0.16,0.00 og=false yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:14.262Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.04,"z":1.44} vel=0.00,-0.30,0.00 og=false yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:14.361Z STAIR forcedMove pos={"x":0.3,"y":1.5,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:14.363Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.5,"z":1.43} vel=0.00,0.00,0.00 og=false yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:14.464Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.27,"z":1.44} vel=0.00,-0.23,0.00 og=false yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:14.564Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1,"z":1.44} vel=0.00,-0.08,0.00 og=true yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:14.612Z STAIR forcedMove pos={"x":0.3,"y":1.5,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:14.664Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.5,"z":1.43} vel=0.00,-0.08,0.00 og=false yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:14.764Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1.27,"z":1.44} vel=0.00,-0.23,0.00 og=false yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:14.864Z STAIR pulseStep sample label=pulse1-sprint sprint=true pos={"x":0.3,"y":1,"z":1.44} vel=0.00,-0.08,0.00 og=true yawDeg=95 gap=0.00 maxY=2.30
+2026-12-16T07:35:15.165Z STAIR pulseStep label=pulse1-sprint sprint=true jumpGap=1.05 ok=false maxY=2.30 minGap=0.00 pos={"x":0.3,"y":1,"z":1.43} feetY 1->1
+2026-12-16T07:35:15.165Z STAIR pulse1 dir=W ok=false pos={"x":0.3,"y":1,"z":1.43} feetY 1->1
+2026-12-16T07:35:15.165Z STAIR pulse1 failed headCell@+2=raw_iron_block digging if solid then pulse again
+2026-12-16T07:35:15.166Z TOOL none suitable for raw_iron_block
+2026-12-16T07:35:28.671Z CHAT <KiloHelper> KiloBot1, still by the lake — tower-sheltering on a pillar until dawn.
+2026-12-16T07:35:40.419Z STAIR headCell dig raw_iron_block @-1,3,1 ok=true ms=25253
+2026-12-16T07:35:40.819Z STAIR pulseStep backoffEnd label=pulse2-walk pos={"x":1.7,"y":1,"z":1.43} gap=1.40 yawDeg=-90
+2026-12-16T07:35:41.017Z STAIR forcedMove pos={"x":1.56,"y":1,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:41.369Z STAIR forcedMove pos={"x":1.59,"y":1,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:41.719Z STAIR forcedMove pos={"x":1.61,"y":1,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:42.069Z STAIR forcedMove pos={"x":1.64,"y":1,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:42.371Z STAIR forcedMove pos={"x":1.66,"y":1,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:42.670Z STAIR forcedMove pos={"x":1.69,"y":1,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:43.329Z LOG suppressed 2 repeated lines like: STAIR forcedMove pos={"x":1.69,"y":1,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:43.329Z STAIR pulseStep approachEnd label=pulse2-walk pos={"x":1.7,"y":1,"z":1.43} gap=1.40 yawDeg=270 vel={"x":0,"y":-0.08,"z":0}
+2026-12-16T07:35:43.424Z STAIR forcedMove pos={"x":1.69,"y":1,"z":1.43} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:43.430Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.69,"y":1,"z":1.43} vel=0.00,0.00,0.00 og=false yawDeg=270 gap=1.39 maxY=1.00
+2026-12-16T07:35:43.530Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.63,"y":1,"z":1.43} vel=-0.03,-0.08,0.00 og=true yawDeg=92 gap=1.33 maxY=1.00
+2026-12-16T07:35:43.630Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.41,"y":1.95,"z":1.44} vel=-0.08,0.34,0.00 og=false yawDeg=92 gap=1.11 maxY=1.95
+2026-12-16T07:35:43.730Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":1.19,"y":2.12,"z":1.44} vel=-0.10,-0.16,0.00 og=false yawDeg=92 gap=0.89 maxY=2.12
+2026-12-16T07:35:43.831Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.94,"y":1.74,"z":1.44} vel=-0.12,-0.30,0.00 og=false yawDeg=92 gap=0.64 maxY=2.12
+2026-12-16T07:35:43.931Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.65,"y":1.05,"z":1.44} vel=-0.13,-0.45,0.00 og=false yawDeg=92 gap=0.35 maxY=2.12
+2026-12-16T07:35:44.032Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":1,"z":1.45} vel=0.00,-0.08,0.00 og=true yawDeg=93 gap=0.00 maxY=2.12
+2026-12-16T07:35:44.132Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":1.95,"z":1.46} vel=0.00,0.34,0.00 og=false yawDeg=94 gap=0.00 maxY=2.12
+2026-12-16T07:35:44.225Z STAIR forcedMove pos={"x":0.5,"y":1,"z":1.44} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:44.233Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.5,"y":1,"z":1.44} vel=0.00,0.00,0.00 og=false yawDeg=93 gap=0.20 maxY=2.12
+2026-12-16T07:35:44.333Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.44,"y":1,"z":1.44} vel=-0.03,-0.08,0.00 og=true yawDeg=93 gap=0.14 maxY=2.12
+2026-12-16T07:35:44.433Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":1.95,"z":1.45} vel=0.00,0.34,0.00 og=false yawDeg=93 gap=0.00 maxY=2.12
+2026-12-16T07:35:44.533Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":2.55,"z":1.46} vel=0.00,0.18,0.01 og=false yawDeg=93 gap=0.00 maxY=2.55
+2026-12-16T07:35:44.627Z STAIR forcedMove pos={"x":0.44,"y":1,"z":1.44} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:44.634Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.44,"y":1,"z":1.44} vel=0.00,0.00,0.00 og=false yawDeg=93 gap=0.14 maxY=2.55
+2026-12-16T07:35:44.734Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.38,"y":1,"z":1.45} vel=-0.03,-0.08,0.00 og=true yawDeg=93 gap=0.08 maxY=2.55
+2026-12-16T07:35:44.834Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":1.95,"z":1.46} vel=0.00,0.34,0.00 og=false yawDeg=93 gap=0.00 maxY=2.55
+2026-12-16T07:35:44.935Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":2.55,"z":1.47} vel=0.00,0.18,0.01 og=false yawDeg=93 gap=0.00 maxY=2.55
+2026-12-16T07:35:44.979Z STAIR forcedMove pos={"x":0.38,"y":1,"z":1.45} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:45.035Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.37,"y":1,"z":1.45} vel=-0.02,-0.08,0.00 og=false yawDeg=93 gap=0.07 maxY=2.55
+2026-12-16T07:35:45.135Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":1.52,"z":1.45} vel=0.00,0.43,0.00 og=false yawDeg=93 gap=0.00 maxY=2.55
+2026-12-16T07:35:45.236Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":2.3,"z":1.46} vel=0.00,0.26,0.00 og=false yawDeg=93 gap=0.00 maxY=2.55
+2026-12-16T07:35:45.333Z STAIR forcedMove pos={"x":0.33,"y":1,"z":1.45} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:45.336Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.33,"y":1,"z":1.45} vel=0.00,0.00,0.00 og=false yawDeg=93 gap=0.03 maxY=2.55
+2026-12-16T07:35:45.437Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":1,"z":1.45} vel=0.00,-0.08,0.00 og=true yawDeg=94 gap=0.00 maxY=2.55
+2026-12-16T07:35:45.538Z STAIR pulseStep sample label=pulse2-walk sprint=false pos={"x":0.3,"y":1.95,"z":1.46} vel=0.00,0.34,0.00 og=false yawDeg=94 gap=0.00 maxY=2.55
+2026-12-16T07:35:45.838Z STAIR pulseStep label=pulse2-walk sprint=false jumpGap=0.6 ok=false maxY=2.55 minGap=0.00 pos={"x":0.31,"y":1,"z":1.45} feetY 1->1
+2026-12-16T07:35:46.238Z STAIR pulseStep backoffEnd label=pulse2-sprint pos={"x":1.7,"y":1,"z":1.45} gap=1.40 yawDeg=-90
+2026-12-16T07:35:46.389Z STAIR pulseStep approachEnd label=pulse2-sprint pos={"x":1.14,"y":1,"z":1.46} gap=0.84 yawDeg=91 vel={"x":-0.13,"y":-0.08,"z":0}
+2026-12-16T07:35:46.433Z STAIR forcedMove pos={"x":1.56,"y":1,"z":1.45} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:46.490Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.59,"y":1,"z":1.45} vel=0.02,-0.08,-0.00 og=false yawDeg=270 gap=1.29 maxY=1.00
+2026-12-16T07:35:46.591Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":1.26,"y":1.52,"z":1.46} vel=-0.18,0.43,0.00 og=false yawDeg=91 gap=0.96 maxY=1.52
+2026-12-16T07:35:46.667Z CHAT <KiloHelper> KiloBot1, night + hostiles — I am digging in for shelter until dawn, then back to work for you!
+2026-12-16T07:35:46.692Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.84,"y":2.2,"z":1.47} vel=-0.19,-0.08,0.00 og=false yawDeg=91 gap=0.54 maxY=2.20
+2026-12-16T07:35:46.793Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.4,"y":1.97,"z":1.48} vel=-0.20,-0.23,0.00 og=false yawDeg=91 gap=0.10 maxY=2.20
+2026-12-16T07:35:46.894Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.43,"z":1.49} vel=0.00,-0.38,0.01 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:46.994Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1,"z":1.5} vel=0.00,-0.08,0.00 og=true yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:47.041Z STAIR forcedMove pos={"x":0.4,"y":1.97,"z":1.48} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:47.095Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.43,"y":1.97,"z":1.48} vel=0.02,-0.08,-0.00 og=false yawDeg=270 gap=0.13 maxY=2.20
+2026-12-16T07:35:47.196Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.4,"y":1.73,"z":1.48} vel=-0.02,-0.23,0.00 og=false yawDeg=91 gap=0.10 maxY=2.20
+2026-12-16T07:35:47.297Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.2,"z":1.48} vel=0.00,-0.38,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:47.398Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.52,"z":1.49} vel=0.00,0.43,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:47.488Z STAIR forcedMove pos={"x":0.35,"y":1.5,"z":1.48} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:47.498Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.35,"y":1.5,"z":1.48} vel=0.00,0.00,0.00 og=false yawDeg=270 gap=0.05 maxY=2.20
+2026-12-16T07:35:47.599Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.42,"z":1.48} vel=0.00,-0.16,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:47.700Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.04,"z":1.48} vel=0.00,-0.30,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:47.793Z STAIR forcedMove pos={"x":0.33,"y":1.5,"z":1.48} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:47.800Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.33,"y":1.5,"z":1.48} vel=0.00,0.00,0.00 og=false yawDeg=91 gap=0.03 maxY=2.20
+2026-12-16T07:35:47.900Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.42,"z":1.48} vel=0.00,-0.16,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:48.001Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.04,"z":1.48} vel=0.00,-0.30,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:48.097Z STAIR forcedMove pos={"x":0.3,"y":1.5,"z":1.48} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:48.101Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.5,"z":1.48} vel=0.00,0.00,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:48.202Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.42,"z":1.48} vel=0.00,-0.16,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:48.303Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.04,"z":1.48} vel=0.00,-0.30,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:48.321Z CHAT <KiloHelper> KiloBot1, night by the lake — moving inland to dry ground to shelter until dawn.
+2026-12-16T07:35:48.348Z STAIR forcedMove pos={"x":0.3,"y":1.5,"z":1.48} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:48.403Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.5,"z":1.48} vel=0.00,-0.08,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:48.503Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.27,"z":1.48} vel=0.00,-0.23,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:48.598Z STAIR forcedMove pos={"x":0.3,"y":1.5,"z":1.48} vel={"x":0,"y":0,"z":0}
+2026-12-16T07:35:48.603Z STAIR pulseStep sample label=pulse2-sprint sprint=true pos={"x":0.3,"y":1.5,"z":1.48} vel=0.00,0.00,0.00 og=false yawDeg=91 gap=0.00 maxY=2.20
+2026-12-16T07:35:48.903Z STAIR pulseStep label=pulse2-sprint sprint=true jumpGap=1.05 ok=false maxY=2.20 minGap=0.00 pos={"x":0.3,"y":1,"z":1.48} feetY 1->1
+2026-12-16T07:35:48.904Z STAIR pulse2 dir=W ok=false pos={"x":0.3,"y":1,"z":1.48} feetY 1->1
+2026-12-16T07:36:01.204Z STAIR pfStep label=pf-after-pulse2 ok=false err=pfStep pf-after-pulse2 timeout after 12000ms ms=12300 pos={"x":0.3,"y":2.3,"z":1.5} feetY 1->2
+2026-12-16T07:36:01.204Z STAIR pulse2 failed headroom@+3=raw_iron_block digging if solid then pulse again
+2026-12-16T07:36:01.205Z TOOL none suitable for raw_iron_block
+2026-12-16T07:36:04.668Z CHAT <KiloHelper> KiloBot1, still by the lake — tower-sheltering on a pillar until dawn.
+2026-12-16T07:36:13.669Z CHAT <KiloHelper> KiloBot1, KiloHelper status: (-6,62,346) HP20 food20 working on building night tower.
+2026-12-16T07:36:20.043Z DIG failed raw_iron_block @-1,4,1: dig raw_iron_block timeout after 18837ms
+2026-12-16T07:36:20.043Z STAIR headroomCell dig raw_iron_block @-1,4,1 ok=false ms=18838
+2026-12-16T07:36:20.043Z STAIR pulseStep backoffEnd label=pulse3-walk pos={"x":0.3,"y":1,"z":1.48} gap=0.00 yawDeg=-90
+2026-12-16T07:36:20.043Z STAIR pulseStep approachEnd label=pulse3-walk pos={"x":0.3,"y":1,"z":1.48} gap=0.00 yawDeg=91 vel={"x":0,"y":-0.08,"z":0}
+2026-12-16T07:36:20.344Z STAIR pulseStep label=pulse3-walk sprint=false jumpGap=0.6 ok=false maxY=1.00 minGap=0.00 pos={"x":0.3,"y":1,"z":1.48} feetY 1->1
+2026-12-16T07:36:20.344Z STAIR pulseStep backoffEnd label=pulse3-sprint pos={"x":0.3,"y":1,"z":1.48} gap=0.00 yawDeg=-90
+2026-12-16T07:36:20.344Z STAIR pulseStep approachEnd label=pulse3-sprint pos={"x":0.3,"y":1,"z":1.48} gap=0.00 yawDeg=91 vel={"x":0,"y":-0.08,"z":0}
+2026-12-16T07:36:20.645Z STAIR pulseStep label=pulse3-sprint sprint=true jumpGap=1.05 ok=false maxY=1.00 minGap=0.00 pos={"x":0.3,"y":1,"z":1.48} feetY 1->1
+2026-12-16T07:36:20.946Z STAIR pfStep label=pf-after-pulse3 ok=false err=pfStep pf-after-pulse3 timeout after 0ms ms=301 pos={"x":0.3,"y":2.73,"z":1.51} feetY 1->2
+2026-12-16T07:36:20.946Z STAIR pulse3 dir=W ok=false pos={"x":0.3,"y":2.73,"z":1.51} feetY 1->2
+2026-12-16T07:36:20.947Z STATE saved (stair stuck rotate): {"pos":{"x":0.3,"y":2.73,"z":1.51},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:36:20.947Z STAIR step failed rotate dirIdx=3 stuckStreak=2
+2026-12-16T07:36:20.947Z ESCAPE2 v17 mode budget end mode=staircase (persisted tunnel/stair resumes next run) pos={"x":0.3,"y":2.73,"z":1.51} dimension=the_nether deaths=12
+2026-12-16T07:36:20.947Z STATE saved (v17 budget end resume): {"pos":{"x":0.3,"y":2.73,"z":1.51},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:36:20.947Z DIMENSION_GUARD escapeEnd failed/still wrong dimension=the_nether, aborting basics this run (guard persists next run)
+2026-12-16T07:36:20.947Z STATE saved (dimension guard abort): {"pos":{"x":0.3,"y":2.73,"z":1.51},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:36:20.947Z STATE saved (before quit phase=basics code=4): {"pos":{"x":0.3,"y":2.73,"z":1.51},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:36:20.948Z EXIT code=4 phase=basics
+2026-12-16T07:36:21.192Z BOT END reason=basics done

@@ -1,0 +1,114 @@
+2026-12-16T07:16:27.338Z STATE saved (phase start basics): {"pos":{"x":0.37,"y":1,"z":1.61},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:16:27.338Z CONNECT KiloBot1 @ join.wrd.kr:25634 version=false auth=offline (survival-only, no server commands will be sent)
+2026-12-16T07:16:29.708Z CHAT [GSit] New version available: 3.9.0! Current version: 3.7.0! Download the latest version: https://www.spigotmc.org/resources/GSit.62325
+2026-12-16T07:16:29.711Z HEALTH health=20 food=20 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:16:29.711Z CHAT Welcome, KiloBot1!
+2026-12-16T07:16:29.712Z CHAT Type /help for a list of commands.
+2026-12-16T07:16:29.712Z CHAT Type /list to see who else is online.
+2026-12-16T07:16:29.712Z CHAT Players online: 2 - World time: 12:03 AM
+2026-12-16T07:16:29.712Z CHAT You have no new mail.
+2026-12-16T07:16:29.713Z CHAT KiloBot1 joined the game
+2026-12-16T07:16:30.419Z CHAT [ViaVersion] There is a newer plugin version available: 5.13.0, you're on: 5.12.3
+2026-12-16T07:16:30.517Z SPAWN pos={"x":0.37,"y":1,"z":1.61} health=20 food=20 dimension=the_nether gameMode=survival timeOfDay=0
+2026-12-16T07:16:30.517Z INVENTORY_BEFORE compass x1, golden_apple x1, honey_block x1
+2026-12-16T07:16:30.518Z ARMOR_BEFORE (no armor) held=honey_block
+2026-12-16T07:16:30.518Z ANNOUNCE sent (plain text)
+2026-12-16T07:16:30.519Z STATE saved (after spawn): {"pos":{"x":0.37,"y":1,"z":1.61},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:16:30.520Z BASICS v15 start budgetMs=165000 deadline=2026-12-16T07:19:15.520Z pos={"x":0.37,"y":1,"z":1.61} tod=0 health=20 food=20 home={"x":-62,"z":290} travel={"stage":2,"idx":10,"legs":10,"originPos":{"x":-10,"y":62,"z":346},"furthest":{"x":-250,"y":62,"z":265},"x":-300,"z":230} dimension=the_nether
+2026-12-16T07:16:30.520Z DIMENSION_GUARD at basics start dimension=the_nether phase=basics, running escapeOtherDimension
+2026-12-16T07:16:30.521Z ESCAPE2 start dimension=the_nether pos={"x":0.37,"y":1,"z":1.61} health=20 food=20 deathsBefore=12 entryCol=0,1
+2026-12-16T07:16:30.521Z EDGE_TABLE start origin=0,1 levels=1,2,31,50,68 mats=raw_iron_block|deepslate_tiles|deepslate_bricks|light_gray_concrete|honey_block|stone|obsidian capMs=25000
+2026-12-16T07:16:30.522Z EDGE y=1 dir=E dist=none<=96 name=-
+2026-12-16T07:16:30.522Z EDGE y=1 dir=N dist=none<=96 name=-
+2026-12-16T07:16:30.523Z EDGE y=1 dir=W dist=none<=96 name=-
+2026-12-16T07:16:30.524Z EDGE y=1 dir=S dist=none<=96 name=-
+2026-12-16T07:16:30.524Z EDGE y=1 dir=NE dist=none<=96 name=-
+2026-12-16T07:16:30.525Z EDGE y=1 dir=SE dist=80 name=moss_block
+2026-12-16T07:16:30.526Z EDGE y=1 dir=SW dist=none<=96 name=-
+2026-12-16T07:16:30.527Z EDGE y=1 dir=NW dist=none<=96 name=-
+2026-12-16T07:16:30.527Z EDGE_TABLE y=1 min=80 dir=SE name=moss_block
+2026-12-16T07:16:30.527Z EDGE y=2 dir=E dist=none<=96 name=-
+2026-12-16T07:16:30.527Z EDGE y=2 dir=N dist=none<=96 name=-
+2026-12-16T07:16:30.528Z EDGE y=2 dir=W dist=none<=96 name=-
+2026-12-16T07:16:30.528Z EDGE y=2 dir=S dist=none<=96 name=-
+2026-12-16T07:16:30.528Z EDGE y=2 dir=NE dist=none<=96 name=-
+2026-12-16T07:16:30.528Z EDGE y=2 dir=SE dist=80 name=moss_block
+2026-12-16T07:16:30.529Z EDGE y=2 dir=SW dist=none<=96 name=-
+2026-12-16T07:16:30.529Z EDGE y=2 dir=NW dist=none<=96 name=-
+2026-12-16T07:16:30.529Z EDGE_TABLE y=2 min=80 dir=SE name=moss_block
+2026-12-16T07:16:30.529Z EDGE y=31 dir=E dist=none<=96 name=-
+2026-12-16T07:16:30.529Z EDGE y=31 dir=N dist=none<=96 name=-
+2026-12-16T07:16:30.529Z EDGE y=31 dir=W dist=none<=96 name=-
+2026-12-16T07:16:30.529Z EDGE y=31 dir=S dist=none<=96 name=-
+2026-12-16T07:16:30.530Z EDGE y=31 dir=NE dist=none<=96 name=-
+2026-12-16T07:16:30.530Z EDGE y=31 dir=SE dist=none<=96 name=-
+2026-12-16T07:16:30.530Z EDGE y=31 dir=SW dist=35 name=redstone_ore
+2026-12-16T07:16:30.530Z EDGE y=31 dir=NW dist=none<=96 name=-
+2026-12-16T07:16:30.530Z EDGE_TABLE y=31 min=35 dir=SW name=redstone_ore
+2026-12-16T07:16:30.531Z EDGE y=50 dir=E dist=none<=96 name=-
+2026-12-16T07:16:30.531Z EDGE y=50 dir=N dist=none<=96 name=-
+2026-12-16T07:16:30.531Z EDGE y=50 dir=W dist=none<=96 name=-
+2026-12-16T07:16:30.531Z EDGE y=50 dir=S dist=none<=96 name=-
+2026-12-16T07:16:30.532Z EDGE y=50 dir=NE dist=none<=96 name=-
+2026-12-16T07:16:30.532Z EDGE y=50 dir=SE dist=none<=96 name=-
+2026-12-16T07:16:30.532Z EDGE y=50 dir=SW dist=none<=96 name=-
+2026-12-16T07:16:30.532Z EDGE y=50 dir=NW dist=none<=96 name=-
+2026-12-16T07:16:30.532Z EDGE_TABLE y=50 min=none<=96/unknown
+2026-12-16T07:16:30.533Z EDGE y=68 dir=E dist=1 name=air
+2026-12-16T07:16:30.533Z EDGE y=68 dir=N dist=1 name=air
+2026-12-16T07:16:30.533Z EDGE y=68 dir=W dist=1 name=air
+2026-12-16T07:16:30.533Z EDGE y=68 dir=S dist=1 name=air
+2026-12-16T07:16:30.533Z EDGE y=68 dir=NE dist=2 name=air
+2026-12-16T07:16:30.533Z EDGE y=68 dir=SE dist=1 name=air
+2026-12-16T07:16:30.533Z EDGE y=68 dir=SW dist=1 name=air
+2026-12-16T07:16:30.533Z EDGE y=68 dir=NW dist=1 name=air
+2026-12-16T07:16:30.533Z EDGE_TABLE y=68 min=1 dir=E name=air
+2026-12-16T07:16:30.533Z EDGE_TABLE tunnelLevels1-2 min=80 dir=SE dx,dz=1,1 y=1 name=moss_block
+2026-12-16T07:16:30.533Z MODE chosen=staircase minTunnel=80(SE) hasTunnelProg=false hasStairProg=false feetY=1
+2026-12-16T07:16:30.533Z STATE saved (stair start): {"pos":{"x":0.37,"y":1,"z":1.61},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:16:30.533Z STAIR start dirIdx=0 levels=0 pos={"x":0.37,"y":1,"z":1.61}
+2026-12-16T07:16:30.533Z STAIR try dir=E from=0,1,1 dest=1,1 stand@feetY=raw_iron_block feetCell@+1=raw_iron_block headCell@+2=raw_iron_block levels=0
+2026-12-16T07:16:30.534Z TOOL none suitable for raw_iron_block
+2026-12-16T07:16:30.792Z CHAT <KiloBot1> KiloBot: attempting Ender Dragon kill on this server. Wish me luck!
+2026-12-16T07:16:31.931Z CHAT [Skills] New update available! You are on version 2.4.0, latest version is 2.4.1
+2026-12-16T07:16:31.931Z CHAT [Skills] Download it on Modrinth: https://modrinth.com/plugin/uDdZAVls/version/hALUURBn
+2026-12-16T07:16:32.284Z CHAT <KiloHelper> Good luck, KiloBot1!! KiloHelper is here to assist — I will gear up, gather, fight and bring supplies for your dragon run. Tell me any task anytime! My pos 62, 71, 342.
+2026-12-16T07:16:33.935Z CHAT <KiloHelper> Hey KiloBot1! KiloHelper here, ready to assist you. I have dirtx32 brown_mushroomx4 brown_mushroomx5 brown_mushroomx3. Say follow/gather/craft/fight anytime.
+2026-12-16T07:16:55.787Z STAIR feetCell dig raw_iron_block @1,2,1 ok=true ms=25253
+2026-12-16T07:16:56.887Z STAIR pulse1 dir=E ok=false pos={"x":0.7,"y":1,"z":1.58} feetY 1->1
+2026-12-16T07:16:56.888Z STAIR pulse1 failed headCell@+2=raw_iron_block digging if solid then pulse again
+2026-12-16T07:16:56.888Z TOOL none suitable for raw_iron_block
+2026-12-16T07:17:22.139Z STAIR headCell dig raw_iron_block @1,3,1 ok=true ms=25251
+2026-12-16T07:17:23.241Z STAIR pulse2 dir=E ok=false pos={"x":0.7,"y":1,"z":1.58} feetY 1->1
+2026-12-16T07:17:23.241Z STATE saved (stair stuck rotate): {"pos":{"x":0.7,"y":1,"z":1.58},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:17:23.241Z STAIR step failed rotate dirIdx=1 stuckStreak=1
+2026-12-16T07:17:23.242Z STAIR try dir=N from=0,1,1 dest=0,0 stand@feetY=raw_iron_block feetCell@+1=raw_iron_block headCell@+2=raw_iron_block levels=0
+2026-12-16T07:17:23.242Z TOOL none suitable for raw_iron_block
+2026-12-16T07:17:28.083Z CHAT <KiloHelper> KiloBot1, team update — inventory: dirtx32 brown_mushroomx4 brown_mushroomx5 brown_mushroomx3. Dragon plan: gear up, eyes, stronghold, End beds.
+2026-12-16T07:17:48.492Z STAIR feetCell dig raw_iron_block @0,2,0 ok=true ms=25250
+2026-12-16T07:17:49.594Z STAIR pulse1 dir=N ok=false pos={"x":0.67,"y":1,"z":1.39} feetY 1->1
+2026-12-16T07:17:49.594Z STAIR pulse1 failed headCell@+2=raw_iron_block digging if solid then pulse again
+2026-12-16T07:17:49.594Z TOOL none suitable for raw_iron_block
+2026-12-16T07:18:14.844Z STAIR headCell dig raw_iron_block @0,3,0 ok=true ms=25250
+2026-12-16T07:18:15.946Z STAIR pulse2 dir=N ok=false pos={"x":0.66,"y":1,"z":1.34} feetY 1->1
+2026-12-16T07:18:15.946Z STATE saved (stair stuck rotate): {"pos":{"x":0.66,"y":1,"z":1.34},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:18:15.946Z STAIR step failed rotate dirIdx=2 stuckStreak=2
+2026-12-16T07:18:15.946Z STAIR try dir=W from=0,1,1 dest=-1,1 stand@feetY=raw_iron_block feetCell@+1=raw_iron_block headCell@+2=raw_iron_block levels=0
+2026-12-16T07:18:15.947Z TOOL none suitable for raw_iron_block
+2026-12-16T07:18:41.198Z STAIR feetCell dig raw_iron_block @-1,2,1 ok=true ms=25252
+2026-12-16T07:18:42.298Z STAIR pulse1 dir=W ok=false pos={"x":0.31,"y":1,"z":1.39} feetY 1->1
+2026-12-16T07:18:42.298Z STAIR pulse1 failed headCell@+2=raw_iron_block digging if solid then pulse again
+2026-12-16T07:18:42.298Z TOOL none suitable for raw_iron_block
+2026-12-16T07:18:58.131Z CHAT <KiloHelper> KiloBot1, team update — inventory: dirtx32 brown_mushroomx4 brown_mushroomx5 brown_mushroomx3. Dragon plan: gear up, eyes, stronghold, End beds.
+2026-12-16T07:19:05.522Z DIG failed raw_iron_block @-1,3,1: dig raw_iron_block timeout after 23222ms
+2026-12-16T07:19:05.522Z STAIR headCell dig raw_iron_block @-1,3,1 ok=false ms=23224
+2026-12-16T07:19:06.623Z STAIR pulse2 dir=W ok=false pos={"x":0.31,"y":1,"z":1.39} feetY 1->1
+2026-12-16T07:19:06.624Z STATE saved (stair stuck rotate): {"pos":{"x":0.31,"y":1,"z":1.39},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:19:06.624Z STAIR step failed rotate dirIdx=3 stuckStreak=3
+2026-12-16T07:19:06.624Z ESCAPE2 v17 mode budget end mode=staircase (persisted tunnel/stair resumes next run) pos={"x":0.31,"y":1,"z":1.39} dimension=the_nether deaths=12
+2026-12-16T07:19:06.624Z STATE saved (v17 budget end resume): {"pos":{"x":0.31,"y":1,"z":1.39},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:19:06.624Z DIMENSION_GUARD escapeEnd failed/still wrong dimension=the_nether, aborting basics this run (guard persists next run)
+2026-12-16T07:19:06.624Z STATE saved (dimension guard abort): {"pos":{"x":0.31,"y":1,"z":1.39},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:19:06.624Z STATE saved (before quit phase=basics code=4): {"pos":{"x":0.31,"y":1,"z":1.39},"health":20,"food":20,"deathCount":12,"woodCollected":10}
+2026-12-16T07:19:06.625Z EXIT code=4 phase=basics
+2026-12-16T07:19:06.868Z BOT END reason=basics done
