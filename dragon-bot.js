@@ -69,6 +69,19 @@ function hasItem(bot, name) {
   return findItemInSlots(bot, name) !== null;
 }
 
+function countTotalPlanks(bot) {
+  let t = 0;
+  for (const n of ['oak_planks', 'spruce_planks', 'birch_planks', 'jungle_planks', 'acacia_planks']) t += countItem(bot, n);
+  return t;
+}
+
+function hasAnySword(bot) {
+  for (const n of ['wooden_sword', 'iron_sword', 'diamond_sword', 'netherite_sword']) {
+    if (hasItem(bot, n)) return true;
+  }
+  return false;
+}
+
 function inventorySummary(bot) {
   const out = [];
   const slots = bot.inventory && bot.inventory.slots;
@@ -105,7 +118,11 @@ function isWaterBlock(bot, pos) {
 }
 
 async function lookAtPoint(bot, point, forceLook) {
-  try { await bot.lookAt(point, forceLook); } catch (e) { log('lookAt error', e && e.message); }
+  try {
+    const p = bot.lookAt(point, forceLook);
+    if (p && typeof p.catch === 'function') p.catch(() => {});
+    await Promise.race([p, sleep(1500)]);
+  } catch (e) { log('lookAt error', e && e.message); }
 }
 
 async function moveTo(bot, target, timeoutMs) {
@@ -198,9 +215,9 @@ function getRecipeByResultName(bot, resultName) {
   return null;
 }
 
-async function craftByRecipe(bot, recipe, count) {
+async function craftByRecipe(bot, recipe, count, tableBlock) {
   try {
-    await bot.craft(recipe, count, undefined);
+    await bot.craft(recipe, count, tableBlock);
     log('craft ok', recipe.result && recipe.result.name, 'x' + count);
     return true;
   } catch (e) {
@@ -261,11 +278,41 @@ async function collectItemEntitiesNear(bot, names, maxDistance) {
   }
 }
 
+async function collectLogItems(bot, names, maxCount) {
+  let got = 0;
+  for (let i=0;i<20 && got<maxCount;i++) {
+    // find first item entity in bot.entities with name in names and !hasItem(bot,name)
+    let target=null;
+    for (const e of Object.values(bot.entities||{})) {
+      if (e && e.type==='item' && names.includes(e.name) && !hasItem(bot,e.name)) { target=e; break; }
+    }
+    if (!target) break;
+    try { await approachNearBlock(bot, target); } catch(e){}
+    await sleep(900);
+    if (hasItem(bot, target.name)) { got++; log('collected log item', target.name); }
+  }
+}
+
 async function phaseBasics(bot) {
   log('phase basics start');
   recordStep('spawn');
   log('pos', bot.entity.position.toString(), 'health', bot.health, 'food', bot.food);
   log('inv', JSON.stringify(inventorySummary(bot)));
+
+  // chicken-egg: crafting_table is a shape-only recipe, so bot.craft needs a
+  // crafting table block. Search the world near spawn for an existing block.
+  let tableBlock = findBlockByName(bot, 'crafting_table', 32) || null;
+  if (!tableBlock) {
+    try {
+      const bs = findBlocksByName(bot, 'crafting_table', 32, 5);
+      if (bs && bs.length) tableBlock = bs[0];
+    } catch (e) {}
+  }
+  if (!tableBlock && !findItemInSlots(bot, 'crafting_table')) {
+    log('blocker: no crafting_table block or item found near spawn');
+    saveState();
+    process.exit(4);
+  }
 
   await ensureGrounded(bot);
 
@@ -291,8 +338,11 @@ async function phaseBasics(bot) {
   log('log blocks', logs.map(b => b.position.toString()).join(' '));
 
   let minedLogs = 0;
+  const mineBudgetMs = 45000;
+  const mineStart = Date.now();
   for (const b of logs) {
-    if (minedLogs >= 2) break;
+    if (minedLogs >= 4) break;
+    if (Date.now() - mineStart > mineBudgetMs) break;
     if (!bot.canDigBlock || !bot.canDigBlock(b)) {
       await approachNearBlock(bot, b);
       await sleep(200);
@@ -305,7 +355,7 @@ async function phaseBasics(bot) {
       }
     }
   }
-  await collectItemEntitiesNear(bot, logNames, 48);
+  await collectLogItems(bot, logNames, 4);
   // try mining an oak_planks block if present (may yield planks items)
   try {
     const oaBlock = findBlockByName(bot, 'oak_planks', 32);
@@ -321,49 +371,64 @@ async function phaseBasics(bot) {
       break;
     }
   }
-  for (let g = 0; g < 5; g++) {
-    if (countItem(bot, 'oak_planks') >= 4) break;
-    let found = false;
-    for (const n of logNames) {
-      if (hasItem(bot, n) && countItem(bot, n) > 0) {
-        if (await craftItemByName(bot, 'oak_planks', 1)) { found = true; break; }
-      }
+  const plankByLog = { oak_log: 'oak_planks', spruce_log: 'spruce_planks', birch_log: 'birch_planks', jungle_log: 'jungle_planks', acacia_log: 'acacia_planks' };
+  for (const n of logNames) {
+    const c = countItem(bot, n);
+    if (c > 0) {
+      const planName = plankByLog[n];
+      if (await craftItemByName(bot, planName, c)) log('crafted planks', planName, c);
     }
-    if (!found) break;
   }
 
   if (!hasItem(bot, 'stick')) {
-    await craftItemByName(bot, 'stick', 1);
+    try {
+      if (!(await craftItemByName(bot, 'stick', 1))) log('stick craft failed');
+    } catch (e) { log('stick craft error', e && (e.stack || e.message)); }
   }
-  if (!hasItem(bot, 'crafting_table')) {
-    await craftItemByName(bot, 'crafting_table', 1);
-  }
-  let tableBlock = null;
-  if (hasItem(bot, 'crafting_table')) {
-    const ref = findBlockByName(bot, 'dirt', 8) || findBlockByName(bot, 'grass_block', 8) || findBlockByName(bot, 'stone', 8);
+  // table: find the table block; if missing, place a crafting_table item on nearby ground
+  tableBlock = findBlockByName(bot, 'crafting_table', 32) || tableBlock || null;
+  if (!tableBlock) {
     const tableItem = findItemInSlots(bot, 'crafting_table');
-    if (ref && tableItem) {
-      if (await equipItem(bot, tableItem)) {
+    if (tableItem) {
+      const ref = findBlockByName(bot, 'dirt', 8) || findBlockByName(bot, 'grass_block', 8) || findBlockByName(bot, 'stone', 8);
+      if (ref && await equipItem(bot, tableItem)) {
         try {
           const Vec3 = require('vec3').Vec3;
           await bot.placeBlock(ref, new Vec3(0, 1, 0));
           log('placeBlock called');
           await sleep(800);
-          tableBlock = findBlockByName(bot, 'crafting_table', 16);
-          log('table block after place', tableBlock && tableBlock.position.toString());
         } catch (e) { log('placeBlock error', e && (e.stack || e.message)); }
       }
     }
+    tableBlock = findBlockByName(bot, 'crafting_table', 32) || null;
+    if (!tableBlock) {
+      try {
+        const bs = findBlocksByName(bot, 'crafting_table', 32, 5);
+        if (bs && bs.length) tableBlock = bs[0];
+      } catch (e) {}
+    }
+    log('table block', tableBlock && tableBlock.position.toString());
   }
   if (!hasItem(bot, 'wooden_sword')) {
-    if (tableBlock) {
-      const recipe = getRecipeByResultName(bot, 'wooden_sword');
-      if (recipe) {
-        try { await bot.craft(recipe, 1, tableBlock); log('crafted sword with table'); }
-        catch (e) { log('sword craft error', e && (e.message || e)); }
+    const recipe = getRecipeByResultName(bot, 'wooden_sword');
+    if (recipe) {
+      if (tableBlock) {
+        try {
+          const p = bot.entity.position;
+          const tb = tableBlock.position;
+          const dx = Math.sign(tb.x - p.x) || 0;
+          const dz = Math.sign(tb.z - p.z) || 0;
+          const target = new (require('vec3').Vec3)(tb.x + dx * 0.9, tb.y, tb.z + dz * 0.9);
+          await moveTo(bot, target, 20000);
+          await sleep(300);
+          try { await lookAtPoint(bot, tb.offset(0.5, 0.5, 0.5)); } catch (e) {}
+          log('approached table block');
+        } catch (e) {}
       }
+      if (await craftByRecipe(bot, recipe, 1, tableBlock)) log('wooden_sword crafted');
+      else log('wooden_sword craft failed');
     } else {
-      await craftItemByName(bot, 'wooden_sword', 1);
+      log('no wooden_sword recipe');
     }
   }
 
@@ -373,7 +438,7 @@ async function phaseBasics(bot) {
   await collectItemEntitiesNear(bot, ['oak_planks', 'stick', 'wooden_sword', 'crafting_table'], 48);
 
   log('final inventory', JSON.stringify(inventorySummary(bot)));
-  log('planks count', countItem(bot, 'oak_planks') + countItem(bot, 'spruce_planks') + countItem(bot, 'birch_planks'));
+  log('planks count', countTotalPlanks(bot));
   return { inv: inventorySummary(bot) };
 }
 
@@ -413,9 +478,10 @@ async function main() {
     await sleep(1500);
     // early criteria check on initial inventory
     const inv0 = inventorySummary(bot);
-    const hasSword0 = inv0.indexOf('wooden_sword') >= 0 || inv0.indexOf('iron_sword') >= 0;
-    const hasTable0 = inv0.indexOf('crafting_table') >= 0;
-    const planks0 = countItem(bot, 'oak_planks') + countItem(bot, 'spruce_planks') + countItem(bot, 'birch_planks');
+    const hasSword0 = hasAnySword(bot);
+    let hasTable0 = inv0.indexOf('crafting_table') >= 0;
+    try { if (findBlockByName(bot, 'crafting_table', 32)) hasTable0 = true; } catch (e) {}
+    const planks0 = countTotalPlanks(bot);
     if (hasSword0 && hasTable0 && planks0 >= 4) {
       const sw = findItemInSlots(bot, 'wooden_sword') || findItemInSlots(bot, 'iron_sword');
       if (sw) { try { await equipItem(bot, sw); } catch (e) {} }
@@ -426,10 +492,11 @@ async function main() {
     }
     const result = await phaseBasics(bot);
     const inv = result.inv;
-    const hasSword = inv.indexOf('wooden_sword') >= 0 || inv.indexOf('iron_sword') >= 0;
-    const hasTable = inv.indexOf('crafting_table') >= 0;
-    const hasPlanks = (countItem(bot, 'oak_planks') + countItem(bot, 'spruce_planks') + countItem(bot, 'birch_planks')) >= 4;
-    log('criteria', JSON.stringify({ hasSword, hasTable, hasPlanks }));
+    const hasSword = hasAnySword(bot);
+    let hasTable = inv.indexOf('crafting_table') >= 0;
+    try { if (findBlockByName(bot, 'crafting_table', 32)) hasTable = true; } catch (e) {}
+    const hasPlanks = countTotalPlanks(bot) >= 4;
+    log('criteria', JSON.stringify({ hasSword, hasTable, hasPlanks, planks: countTotalPlanks(bot) }));
     if (hasSword && hasTable && hasPlanks) {
       state.exitCode = 0;
       log('SUCCESS');
