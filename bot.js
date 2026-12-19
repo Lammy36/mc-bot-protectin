@@ -27,12 +27,49 @@ async function main() {
     return;
   }
 
+  // Load verified mineflayer plugins (pathfinder, collectblock, tool, pvp, auto-eat, trailblazer, builder, ender). Broken ones are skipped.
+  try {
+    const { loadPlugins } = require('./plugins');
+    await loadPlugins(bot);
+  } catch (e) {
+    console.error('Plugin loading failed:', e);
+  }
+
+  // Display bridge (port 8080 /ws, prismarine-viewer proxy, cloudflared tunnel).
   try {
     const displayBridge = require('./display-bridge');
     displayBridge.init(bot);
   } catch (e) {
     console.error('Display bridge failed to initialize:', e);
   }
+
+  // Reflexes (auto-eat, auto-equip, low-health retreat, hazard avoidance,
+  // respawn drop collection, reconnect on kick) and status logging.
+  try {
+    const { initReflexes } = require('./reflexes');
+    const { logStatus } = require('./status');
+    const reconnect = async () => {
+      const { loadConfig: lc } = require('./src/config');
+      const { connectBot: cb } = require('./src/connection');
+      const { createRegistry: cr } = require('./src/hostileRegistry');
+      const cfgPath = process.env.CONFIG_PATH || path.join(__dirname, 'config.json');
+      const cfg = lc(cfgPath);
+      const reg = cr();
+      const b = await cb(cfg, { logger, registry: reg });
+      if (!b) throw new Error('reconnect failed');
+      return b;
+    };
+    initReflexes(bot, { reconnect });
+    logStatus(bot);
+  } catch (e) {
+    console.error('reflexes/status init error:', e);
+  }
+
+  // periodic status logging (compact status after every action)
+  try {
+    const { logStatus } = require('./status');
+    setInterval(() => { try { logStatus(bot); } catch (e) {} }, 5000);
+  } catch (e) {}
 
   const guardian = new GuardianController({ bot, config, logger, registry });
   guardian.start();
